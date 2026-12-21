@@ -1,0 +1,2784 @@
+{
+  "fiscalYearLabel": "令和8年（2026年）",
+  "yearOverview": "令和8年は、2〜3月の第1回定例会で令和8年度当初予算（一般会計970億5,000万円）や茅ヶ崎海岸グランドプラン推進基金条例などを審議し、6月の第2回定例会では補正予算やUR家賃減免の実施を求める意見書（賛成19・反対4）を扱いました。8月31日〜9月30日の第3回定例会では令和7年度決算の認定が中心で、非核三原則の尊重と堅持を求める意見書は賛成18・反対6と意見が分かれました。11月27日〜12月18日の第4回定例会では給与改定関連の補正予算・条例改正や犯罪被害者等支援条例改正などを審議し、採決対象は全て反対0でした。\n2026年中の臨時会は公式資料で確認できなかったため収録していません。第2回定例会の一般質問は公式通告一覧表本文を確認できなかったため未収録で、第4回定例会の陳情第15〜18号は審査結果本文を確認できず「結果未確認」としています。答弁要旨・討論は会議録・議会だよりで確認できた範囲のみ記載しています。",
+  "sessions": [
+    {
+      "id": "2026-regular1",
+      "name": "令和8年第1回定例会",
+      "type": "定例会",
+      "startDate": "2026-02-24",
+      "endDate": "2026-03-24",
+      "status": "held",
+      "overview": "会期29日間。市長の施政方針演説と提出議案に対する総括質疑（会派代表者等8人）を行い、令和8年度当初予算（一般会計970.5億円、前年度比6.6％減）や茅ヶ崎海岸グランドプラン推進基金条例の新規制定、指定管理者の指定20件などを審議した。議案等78件（議案67件・議会議案5件・諮問1件・報告3件・陳情2件）。",
+      "notes": "賛否数は公式採決結果PDFの議員別記号を数えたもので、議長（表決に加わらず）を除く表決参加23人で数えた。議員名欄の人数との差（欠席等）の理由は未確認。陳情2件は参考配布で賛否人数の公表はなく vote を省略した。報告は表決対象でないため vote を省略した。総括質疑の答弁要旨と各議案の討論内容は、会議録・議会だよりで対応を確定できる形で確認できなかったため answerSummary と discussion は入れていない（推測で書いていない）。意見が分かれたのは議案第2号（反対3）、当初予算等（議案第7〜10号・第12号、反対2）、議案第23号（反対1）、議案第25・26号（反対2）で、反対理由は未確認。",
+      "bills": [
+        {
+          "id": "2026-regular1-1",
+          "number": "議案第1号",
+          "title": "専決処分の承認について",
+          "result": "承認",
+          "vote": "賛成23・反対0",
+          "summary": "令和7年度一般会計補正予算（第12号）の専決処分で、衆議院議員総選挙費委託金等により歳入歳出それぞれ114,151千円を追加し総額108,995,945千円としたもの。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.chigasaki.kanagawa.jp/_res/projects/default_project/_page_/001/066/639/R8t1_saiketsu_0324.pdf"
+        },
+        {
+          "id": "2026-regular1-2",
+          "number": "議案第2号",
+          "title": "令和7年度茅ヶ崎市一般会計補正予算（第13号）",
+          "result": "可決",
+          "vote": "賛成20・反対3",
+          "summary": "歳入歳出それぞれ3,763,722千円を追加し総額112,759,667千円とするもの。民生費、土木費、教育費、基金積立等を含む。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.chigasaki.kanagawa.jp/_res/projects/default_project/_page_/001/066/639/R8t1_saiketsu_0324.pdf"
+        },
+        {
+          "id": "2026-regular1-3",
+          "number": "議案第3号",
+          "title": "令和7年度茅ヶ崎市国民健康保険事業特別会計補正予算（第4号）",
+          "result": "可決",
+          "vote": "賛成23・反対0",
+          "summary": "378,916千円を追加し総額22,957,160千円とするもの。国民健康保険運営基金積立等を含む。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.chigasaki.kanagawa.jp/_res/projects/default_project/_page_/001/066/639/R8t1_saiketsu_0324.pdf"
+        },
+        {
+          "id": "2026-regular1-4",
+          "number": "議案第4号",
+          "title": "令和7年度茅ヶ崎市介護保険事業特別会計補正予算（第4号）",
+          "result": "可決",
+          "vote": "賛成23・反対0",
+          "summary": "282,439千円を追加し総額20,393,879千円とするもの。保険給付費等を含む。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.chigasaki.kanagawa.jp/_res/projects/default_project/_page_/001/066/639/R8t1_saiketsu_0324.pdf"
+        },
+        {
+          "id": "2026-regular1-5",
+          "number": "議案第5号",
+          "title": "令和7年度茅ヶ崎市公共下水道事業会計補正予算（第4号）",
+          "result": "可決",
+          "vote": "賛成23・反対0",
+          "summary": "柳島地内外管渠更生事業経費の債務負担行為（限度額86,755千円）等を定めるもの。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.chigasaki.kanagawa.jp/_res/projects/default_project/_page_/001/066/639/R8t1_saiketsu_0324.pdf"
+        },
+        {
+          "id": "2026-regular1-6",
+          "number": "議案第6号",
+          "title": "令和7年度茅ヶ崎市病院事業会計補正予算（第3号）",
+          "result": "可決",
+          "vote": "賛成23・反対0",
+          "summary": "収益的収入に5,117千円を追加し予定額13,422,457千円とするもの。国民健康保険事業特別会計負担金による。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.chigasaki.kanagawa.jp/_res/projects/default_project/_page_/001/066/639/R8t1_saiketsu_0324.pdf"
+        },
+        {
+          "id": "2026-regular1-7",
+          "number": "議案第7号",
+          "title": "令和8年度茅ヶ崎市一般会計予算",
+          "result": "可決",
+          "vote": "賛成21・反対2",
+          "summary": "予算額97,050,000千円で前年度比6.6％減の当初予算。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.chigasaki.kanagawa.jp/_res/projects/default_project/_page_/001/066/639/R8t1_saiketsu_0324.pdf"
+        },
+        {
+          "id": "2026-regular1-8",
+          "number": "議案第8号",
+          "title": "令和8年度茅ヶ崎市国民健康保険事業特別会計予算",
+          "result": "可決",
+          "vote": "賛成21・反対2",
+          "summary": "予算額22,750,000千円で前年度比0.8％増の当初予算。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.chigasaki.kanagawa.jp/_res/projects/default_project/_page_/001/066/639/R8t1_saiketsu_0324.pdf"
+        },
+        {
+          "id": "2026-regular1-9",
+          "number": "議案第9号",
+          "title": "令和8年度茅ヶ崎市後期高齢者医療事業特別会計予算",
+          "result": "可決",
+          "vote": "賛成21・反対2",
+          "summary": "予算額5,630,000千円で前年度比13.8％増の当初予算。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.chigasaki.kanagawa.jp/_res/projects/default_project/_page_/001/066/639/R8t1_saiketsu_0324.pdf"
+        },
+        {
+          "id": "2026-regular1-10",
+          "number": "議案第10号",
+          "title": "令和8年度茅ヶ崎市介護保険事業特別会計予算",
+          "result": "可決",
+          "vote": "賛成21・反対2",
+          "summary": "予算額20,057,000千円で前年度比2.8％増の当初予算。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.chigasaki.kanagawa.jp/_res/projects/default_project/_page_/001/066/639/R8t1_saiketsu_0324.pdf"
+        },
+        {
+          "id": "2026-regular1-11",
+          "number": "議案第11号",
+          "title": "令和8年度茅ヶ崎市公共用地先行取得事業特別会計予算",
+          "result": "可決",
+          "vote": "賛成23・反対0",
+          "summary": "予算額85,025千円で前年度比177.6％増の当初予算。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.chigasaki.kanagawa.jp/_res/projects/default_project/_page_/001/066/639/R8t1_saiketsu_0324.pdf"
+        },
+        {
+          "id": "2026-regular1-12",
+          "number": "議案第12号",
+          "title": "令和8年度茅ヶ崎市公共下水道事業会計予算",
+          "result": "可決",
+          "vote": "賛成21・反対2",
+          "summary": "予算額10,696,400千円で前年度比0.1％減の当初予算。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.chigasaki.kanagawa.jp/_res/projects/default_project/_page_/001/066/639/R8t1_saiketsu_0324.pdf"
+        },
+        {
+          "id": "2026-regular1-13",
+          "number": "議案第13号",
+          "title": "令和8年度茅ヶ崎市病院事業会計予算",
+          "result": "可決",
+          "vote": "賛成23・反対0",
+          "summary": "予算額17,729,135千円で前年度比8.4％増の当初予算。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.chigasaki.kanagawa.jp/_res/projects/default_project/_page_/001/066/639/R8t1_saiketsu_0324.pdf"
+        },
+        {
+          "id": "2026-regular1-14",
+          "number": "議案第14号",
+          "title": "茅ヶ崎海岸グランドプラン推進基金条例",
+          "result": "可決",
+          "vote": "賛成23・反対0",
+          "summary": "茅ヶ崎海岸グランドプランの推進を目的に基金を設置する新規条例。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.chigasaki.kanagawa.jp/_res/projects/default_project/_page_/001/066/639/R8t1_saiketsu_0324.pdf"
+        },
+        {
+          "id": "2026-regular1-15",
+          "number": "議案第15号",
+          "title": "茅ヶ崎市行政手続等における情報通信の技術の利用に関する条例の一部を改正する条例",
+          "result": "可決",
+          "vote": "賛成23・反対0",
+          "summary": "申請等に係る添付書類の省略等により利便性向上と行政運営の簡素化・効率化を図る改正。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.chigasaki.kanagawa.jp/_res/projects/default_project/_page_/001/066/639/R8t1_saiketsu_0324.pdf"
+        },
+        {
+          "id": "2026-regular1-16",
+          "number": "議案第16号",
+          "title": "茅ヶ崎市職員定数条例の一部を改正する条例",
+          "result": "可決",
+          "vote": "賛成23・反対0",
+          "summary": "相当期間職務に従事しない職員を定数のほかに置き、代替者を任用できるようにする改正。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.chigasaki.kanagawa.jp/_res/projects/default_project/_page_/001/066/639/R8t1_saiketsu_0324.pdf"
+        },
+        {
+          "id": "2026-regular1-17",
+          "number": "議案第17号",
+          "title": "茅ヶ崎市議会議員の議員報酬及び費用弁償等に関する条例等の一部を改正する条例",
+          "result": "可決",
+          "vote": "賛成23・反対0",
+          "summary": "職員の期末・勤勉手当改定に鑑み、議員・特別職・会計年度任用職員の手当額を改定する改正。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.chigasaki.kanagawa.jp/_res/projects/default_project/_page_/001/066/639/R8t1_saiketsu_0324.pdf"
+        },
+        {
+          "id": "2026-regular1-18",
+          "number": "議案第18号",
+          "title": "茅ヶ崎市特別職の職員で非常勤のものの報酬及び費用弁償に関する条例の一部を改正する条例",
+          "result": "可決",
+          "vote": "賛成23・反対0",
+          "summary": "産業医その他の嘱託医の報酬額を改める改正。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.chigasaki.kanagawa.jp/_res/projects/default_project/_page_/001/066/639/R8t1_saiketsu_0324.pdf"
+        },
+        {
+          "id": "2026-regular1-19",
+          "number": "議案第19号",
+          "title": "茅ヶ崎市特別職の職員で非常勤のものの報酬及び費用弁償に関する条例の一部を改正する条例",
+          "result": "可決",
+          "vote": "賛成23・反対0",
+          "summary": "市長所管の児童福祉事業で虐待事案の事実確認等をした場合に、児童福祉法に基づく報告をする者として市長が指定した者への報酬額を定める改正。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.chigasaki.kanagawa.jp/_res/projects/default_project/_page_/001/066/639/R8t1_saiketsu_0324.pdf"
+        },
+        {
+          "id": "2026-regular1-20",
+          "number": "議案第20号",
+          "title": "茅ヶ崎市職員給与条例及び茅ヶ崎市一般職の任期付職員の採用等に関する条例の一部を改正する条例",
+          "result": "可決",
+          "vote": "賛成23・反対0",
+          "summary": "国家公務員に準じて職員の期末・勤勉手当を改定する改正。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.chigasaki.kanagawa.jp/_res/projects/default_project/_page_/001/066/639/R8t1_saiketsu_0324.pdf"
+        },
+        {
+          "id": "2026-regular1-21",
+          "number": "議案第21号",
+          "title": "茅ヶ崎市職員旅費条例の一部を改正する条例",
+          "result": "可決",
+          "vote": "賛成23・反対0",
+          "summary": "国家公務員等の旅費法改正を踏まえ、旅費の種目・内容等を見直す改正。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.chigasaki.kanagawa.jp/_res/projects/default_project/_page_/001/066/639/R8t1_saiketsu_0324.pdf"
+        },
+        {
+          "id": "2026-regular1-22",
+          "number": "議案第22号",
+          "title": "茅ヶ崎市手数料条例及び茅ヶ崎市建築審査会条例の一部を改正する条例",
+          "result": "可決",
+          "vote": "賛成23・反対0",
+          "summary": "マンション建替え円滑化法改正による高さ特例許可申請の審査手数料等を定める改正。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.chigasaki.kanagawa.jp/_res/projects/default_project/_page_/001/066/639/R8t1_saiketsu_0324.pdf"
+        },
+        {
+          "id": "2026-regular1-23",
+          "number": "議案第23号",
+          "title": "茅ヶ崎市地域コミュニティの認定等に関する条例の一部を改正する条例",
+          "result": "可決",
+          "vote": "賛成22・反対1",
+          "summary": "認定コミュニティの認定基準を緩和し、地域における公益増進を図る改正。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.chigasaki.kanagawa.jp/_res/projects/default_project/_page_/001/066/639/R8t1_saiketsu_0324.pdf"
+        },
+        {
+          "id": "2026-regular1-24",
+          "number": "議案第24号",
+          "title": "茅ヶ崎市印鑑条例の一部を改正する条例",
+          "result": "可決",
+          "vote": "賛成23・反対0",
+          "summary": "電気通信事業法改正に伴う規定整備。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.chigasaki.kanagawa.jp/_res/projects/default_project/_page_/001/066/639/R8t1_saiketsu_0324.pdf"
+        },
+        {
+          "id": "2026-regular1-25",
+          "number": "議案第25号",
+          "title": "茅ヶ崎市国民健康保険条例の一部を改正する条例",
+          "result": "可決",
+          "vote": "賛成21・反対2",
+          "summary": "国民健康保険法改正に伴い、子ども・子育て支援納付金の納付に要する費用を徴収する改正。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.chigasaki.kanagawa.jp/_res/projects/default_project/_page_/001/066/639/R8t1_saiketsu_0324.pdf"
+        },
+        {
+          "id": "2026-regular1-26",
+          "number": "議案第26号",
+          "title": "茅ヶ崎市介護保険条例の一部を改正する条例",
+          "result": "可決",
+          "vote": "賛成21・反対2",
+          "summary": "介護保険法施行令改正に伴い、令和8年度保険料率算定に関する合計所得金額・基準の特例を定める改正。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.chigasaki.kanagawa.jp/_res/projects/default_project/_page_/001/066/639/R8t1_saiketsu_0324.pdf"
+        },
+        {
+          "id": "2026-regular1-27",
+          "number": "議案第27号",
+          "title": "茅ヶ崎市歯及び口腔の健康づくりの推進に関する条例の一部を改正する条例",
+          "result": "可決",
+          "vote": "賛成23・反対0",
+          "summary": "オーラルフレイル対策や災害時歯科医療等の重要性に鑑み、基本的施策を拡充する改正。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.chigasaki.kanagawa.jp/_res/projects/default_project/_page_/001/066/639/R8t1_saiketsu_0324.pdf"
+        },
+        {
+          "id": "2026-regular1-28",
+          "number": "議案第28号",
+          "title": "茅ヶ崎市火災予防条例の一部を改正する条例",
+          "result": "可決",
+          "vote": "賛成23・反対0",
+          "summary": "省令改正に伴い、簡易サウナ設備の位置・構造・管理基準を緩和する等の改正。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.chigasaki.kanagawa.jp/_res/projects/default_project/_page_/001/066/639/R8t1_saiketsu_0324.pdf"
+        },
+        {
+          "id": "2026-regular1-29",
+          "number": "議案第29号",
+          "title": "固定資産評価審査委員会委員の選任について",
+          "result": "同意",
+          "vote": "賛成23・反対0",
+          "summary": "固定資産評価審査委員会委員に冨樫絵美氏を選任するもの。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.chigasaki.kanagawa.jp/_res/projects/default_project/_page_/001/066/639/R8t1_saiketsu_0324.pdf"
+        },
+        {
+          "id": "2026-regular1-30",
+          "number": "議案第30号",
+          "title": "工事請負契約の締結について",
+          "result": "可決",
+          "vote": "賛成23・反対0",
+          "summary": "新鶴嶺橋長寿命化修繕工事の契約で、一般競争入札、契約額178,090,000円、相手方浅岡建設株式会社、竣工期限令和9年2月12日。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.chigasaki.kanagawa.jp/_res/projects/default_project/_page_/001/066/639/R8t1_saiketsu_0324.pdf"
+        },
+        {
+          "id": "2026-regular1-31",
+          "number": "議案第31号",
+          "title": "工事請負契約の変更について",
+          "result": "可決",
+          "vote": "賛成23・反対0",
+          "summary": "（仮称）松林地区地域集会施設建設（建築）工事の契約額を726,000,000円から731,758,500円へ変更するもの。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.chigasaki.kanagawa.jp/_res/projects/default_project/_page_/001/066/639/R8t1_saiketsu_0324.pdf"
+        },
+        {
+          "id": "2026-regular1-32",
+          "number": "議案第32号",
+          "title": "工事請負契約の変更について",
+          "result": "可決",
+          "vote": "賛成23・反対0",
+          "summary": "（仮称）松林地区地域集会施設建設（電気設備）工事の契約額を190,300,000円から192,284,400円へ変更するもの。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.chigasaki.kanagawa.jp/_res/projects/default_project/_page_/001/066/639/R8t1_saiketsu_0324.pdf"
+        },
+        {
+          "id": "2026-regular1-33",
+          "number": "議案第33号",
+          "title": "指定管理者の指定について",
+          "result": "可決",
+          "vote": "賛成23・反対0",
+          "summary": "茅ヶ崎地区コミュニティセンターの指定管理者に茅ヶ崎地区コミュニティセンター管理運営委員会を指定するもの。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.chigasaki.kanagawa.jp/_res/projects/default_project/_page_/001/066/639/R8t1_saiketsu_0324.pdf"
+        },
+        {
+          "id": "2026-regular1-34",
+          "number": "議案第34号",
+          "title": "指定管理者の指定について",
+          "result": "可決",
+          "vote": "賛成23・反対0",
+          "summary": "南湖会館の指定管理者に南湖地区まちぢから協議会を指定するもの。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.chigasaki.kanagawa.jp/_res/projects/default_project/_page_/001/066/639/R8t1_saiketsu_0324.pdf"
+        },
+        {
+          "id": "2026-regular1-35",
+          "number": "議案第35号",
+          "title": "指定管理者の指定について",
+          "result": "可決",
+          "vote": "賛成23・反対0",
+          "summary": "高砂コミュニティセンターの指定管理者に茅ヶ崎南地区まちぢから協議会を指定するもの。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.chigasaki.kanagawa.jp/_res/projects/default_project/_page_/001/066/639/R8t1_saiketsu_0324.pdf"
+        },
+        {
+          "id": "2026-regular1-36",
+          "number": "議案第36号",
+          "title": "指定管理者の指定について",
+          "result": "可決",
+          "vote": "賛成23・反対0",
+          "summary": "海岸地区コミュニティセンターの指定管理者に海岸地区まちぢから協議会を指定するもの。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.chigasaki.kanagawa.jp/_res/projects/default_project/_page_/001/066/639/R8t1_saiketsu_0324.pdf"
+        },
+        {
+          "id": "2026-regular1-37",
+          "number": "議案第37号",
+          "title": "指定管理者の指定について",
+          "result": "可決",
+          "vote": "賛成23・反対0",
+          "summary": "鶴嶺西コミュニティセンターの指定管理者に鶴嶺西地区まちぢから協議会を指定するもの。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.chigasaki.kanagawa.jp/_res/projects/default_project/_page_/001/066/639/R8t1_saiketsu_0324.pdf"
+        },
+        {
+          "id": "2026-regular1-38",
+          "number": "議案第38号",
+          "title": "指定管理者の指定について",
+          "result": "可決",
+          "vote": "賛成23・反対0",
+          "summary": "鶴嶺東コミュニティセンターの指定管理者に鶴嶺東コミュニティセンター管理運営委員会を指定するもの。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.chigasaki.kanagawa.jp/_res/projects/default_project/_page_/001/066/639/R8t1_saiketsu_0324.pdf"
+        },
+        {
+          "id": "2026-regular1-39",
+          "number": "議案第39号",
+          "title": "指定管理者の指定について",
+          "result": "可決",
+          "vote": "賛成23・反対0",
+          "summary": "コミュニティセンター湘南の指定管理者に湘南地区まちぢから協議会を指定するもの。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.chigasaki.kanagawa.jp/_res/projects/default_project/_page_/001/066/639/R8t1_saiketsu_0324.pdf"
+        },
+        {
+          "id": "2026-regular1-40",
+          "number": "議案第40号",
+          "title": "指定管理者の指定について",
+          "result": "可決",
+          "vote": "賛成23・反対0",
+          "summary": "小和田地区コミュニティセンターの指定管理者に小和田地区まちぢから協議会を指定するもの。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.chigasaki.kanagawa.jp/_res/projects/default_project/_page_/001/066/639/R8t1_saiketsu_0324.pdf"
+        },
+        {
+          "id": "2026-regular1-41",
+          "number": "議案第41号",
+          "title": "指定管理者の指定について",
+          "result": "可決",
+          "vote": "賛成23・反対0",
+          "summary": "松浪コミュニティセンターの指定管理者に松浪地区まちぢから協議会を指定するもの。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.chigasaki.kanagawa.jp/_res/projects/default_project/_page_/001/066/639/R8t1_saiketsu_0324.pdf"
+        },
+        {
+          "id": "2026-regular1-42",
+          "number": "議案第42号",
+          "title": "指定管理者の指定について",
+          "result": "可決",
+          "vote": "賛成23・反対0",
+          "summary": "浜須賀会館（地域集会施設）の指定管理者に浜須賀会館管理運営委員会を指定するもの。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.chigasaki.kanagawa.jp/_res/projects/default_project/_page_/001/066/639/R8t1_saiketsu_0324.pdf"
+        },
+        {
+          "id": "2026-regular1-43",
+          "number": "議案第43号",
+          "title": "指定管理者の指定について",
+          "result": "可決",
+          "vote": "賛成23・反対0",
+          "summary": "小出地区コミュニティセンターの指定管理者に小出地区コミュニティセンター管理運営委員会を指定するもの。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.chigasaki.kanagawa.jp/_res/projects/default_project/_page_/001/066/639/R8t1_saiketsu_0324.pdf"
+        },
+        {
+          "id": "2026-regular1-44",
+          "number": "議案第44号",
+          "title": "指定管理者の指定について",
+          "result": "可決",
+          "vote": "賛成23・反対0",
+          "summary": "しおさい南湖の指定管理者に南湖地区まちぢから協議会を指定するもの。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.chigasaki.kanagawa.jp/_res/projects/default_project/_page_/001/066/639/R8t1_saiketsu_0324.pdf"
+        },
+        {
+          "id": "2026-regular1-45",
+          "number": "議案第45号",
+          "title": "指定管理者の指定について",
+          "result": "可決",
+          "vote": "賛成23・反対0",
+          "summary": "浜須賀会館（老人憩の家）の指定管理者に浜須賀会館管理運営委員会を指定するもの。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.chigasaki.kanagawa.jp/_res/projects/default_project/_page_/001/066/639/R8t1_saiketsu_0324.pdf"
+        },
+        {
+          "id": "2026-regular1-46",
+          "number": "議案第46号",
+          "title": "指定管理者の指定について",
+          "result": "可決",
+          "vote": "賛成23・反対0",
+          "summary": "皆楽荘の指定管理者に小出地区コミュニティセンター管理運営委員会を指定するもの。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.chigasaki.kanagawa.jp/_res/projects/default_project/_page_/001/066/639/R8t1_saiketsu_0324.pdf"
+        },
+        {
+          "id": "2026-regular1-47",
+          "number": "議案第47号",
+          "title": "指定管理者の指定について",
+          "result": "可決",
+          "vote": "賛成23・反対0",
+          "summary": "子どもの家茅っ子（かやっこ）の指定管理者に茅ヶ崎地区コミュニティセンター管理運営委員会を指定するもの。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.chigasaki.kanagawa.jp/_res/projects/default_project/_page_/001/066/639/R8t1_saiketsu_0324.pdf"
+        },
+        {
+          "id": "2026-regular1-48",
+          "number": "議案第48号",
+          "title": "指定管理者の指定について",
+          "result": "可決",
+          "vote": "賛成23・反対0",
+          "summary": "子どもの家さんぽみちの指定管理者に鶴嶺東コミュニティセンター管理運営委員会を指定するもの。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.chigasaki.kanagawa.jp/_res/projects/default_project/_page_/001/066/639/R8t1_saiketsu_0324.pdf"
+        },
+        {
+          "id": "2026-regular1-49",
+          "number": "議案第49号",
+          "title": "指定管理者の指定について",
+          "result": "可決",
+          "vote": "賛成23・反対0",
+          "summary": "子どもの家わくわくらんどの指定管理者に湘南地区まちぢから協議会を指定するもの。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.chigasaki.kanagawa.jp/_res/projects/default_project/_page_/001/066/639/R8t1_saiketsu_0324.pdf"
+        },
+        {
+          "id": "2026-regular1-50",
+          "number": "議案第50号",
+          "title": "指定管理者の指定について",
+          "result": "可決",
+          "vote": "賛成23・反対0",
+          "summary": "子どもの家銀河（ぎんが）の指定管理者に小和田地区まちぢから協議会を指定するもの。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.chigasaki.kanagawa.jp/_res/projects/default_project/_page_/001/066/639/R8t1_saiketsu_0324.pdf"
+        },
+        {
+          "id": "2026-regular1-51",
+          "number": "議案第51号",
+          "title": "指定管理者の指定について",
+          "result": "可決",
+          "vote": "賛成23・反対0",
+          "summary": "子どもの家なみっこの指定管理者に松浪地区まちぢから協議会を指定するもの。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.chigasaki.kanagawa.jp/_res/projects/default_project/_page_/001/066/639/R8t1_saiketsu_0324.pdf"
+        },
+        {
+          "id": "2026-regular1-52",
+          "number": "議案第52号",
+          "title": "指定管理者の指定について",
+          "result": "可決",
+          "vote": "賛成23・反対0",
+          "summary": "子どもの家わいわいハウスの指定管理者に小出地区コミュニティセンター管理運営委員会を指定するもの。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.chigasaki.kanagawa.jp/_res/projects/default_project/_page_/001/066/639/R8t1_saiketsu_0324.pdf"
+        },
+        {
+          "id": "2026-regular1-53",
+          "number": "議案第53号の1",
+          "title": "市道路線の廃止について",
+          "result": "可決",
+          "vote": "賛成23・反対0",
+          "summary": "旭が丘地内で帰属道路との再編成に伴い市道1846号線を廃止するもの。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.chigasaki.kanagawa.jp/_res/projects/default_project/_page_/001/066/639/R8t1_saiketsu_0324.pdf"
+        },
+        {
+          "id": "2026-regular1-54",
+          "number": "議案第53号の2",
+          "title": "市道路線の廃止について",
+          "result": "可決",
+          "vote": "賛成23・反対0",
+          "summary": "東海岸北三丁目地内で市道1958号線を廃止するもの。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.chigasaki.kanagawa.jp/_res/projects/default_project/_page_/001/066/639/R8t1_saiketsu_0324.pdf"
+        },
+        {
+          "id": "2026-regular1-55",
+          "number": "議案第54号の1",
+          "title": "市道路線の認定について",
+          "result": "可決",
+          "vote": "賛成23・反対0",
+          "summary": "旭が丘地内の帰属道路と市道1846号線を再編成し市道1979号線として認定するもの。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.chigasaki.kanagawa.jp/_res/projects/default_project/_page_/001/066/639/R8t1_saiketsu_0324.pdf"
+        },
+        {
+          "id": "2026-regular1-56",
+          "number": "議案第54号の2",
+          "title": "市道路線の認定について",
+          "result": "可決",
+          "vote": "賛成23・反対0",
+          "summary": "東海岸北三丁目地内の帰属道路と市道1958号線を再編成し市道1980号線として認定するもの。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.chigasaki.kanagawa.jp/_res/projects/default_project/_page_/001/066/639/R8t1_saiketsu_0324.pdf"
+        },
+        {
+          "id": "2026-regular1-57",
+          "number": "議案第54号の3",
+          "title": "市道路線の認定について",
+          "result": "可決",
+          "vote": "賛成23・反対0",
+          "summary": "白浜町地内の帰属道路を市道1981号線として認定するもの。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.chigasaki.kanagawa.jp/_res/projects/default_project/_page_/001/066/639/R8t1_saiketsu_0324.pdf"
+        },
+        {
+          "id": "2026-regular1-58",
+          "number": "議案第54号の4",
+          "title": "市道路線の認定について",
+          "result": "可決",
+          "vote": "賛成23・反対0",
+          "summary": "室田二丁目地内で寄附された道路を市道3539号線として認定するもの。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.chigasaki.kanagawa.jp/_res/projects/default_project/_page_/001/066/639/R8t1_saiketsu_0324.pdf"
+        },
+        {
+          "id": "2026-regular1-59",
+          "number": "議案第54号の5",
+          "title": "市道路線の認定について",
+          "result": "可決",
+          "vote": "賛成23・反対0",
+          "summary": "甘沼地内の帰属道路を市道6564号線として認定するもの。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.chigasaki.kanagawa.jp/_res/projects/default_project/_page_/001/066/639/R8t1_saiketsu_0324.pdf"
+        },
+        {
+          "id": "2026-regular1-60",
+          "number": "議案第55号",
+          "title": "令和7年度茅ヶ崎市一般会計補正予算（第14号）",
+          "result": "可決",
+          "vote": "賛成23・反対0",
+          "summary": "834,515千円を追加し総額113,594,182千円とするもの。公共施設等再編整備基金積立金800,000千円等を含む。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.chigasaki.kanagawa.jp/_res/projects/default_project/_page_/001/066/639/R8t1_saiketsu_0324.pdf"
+        },
+        {
+          "id": "2026-regular1-61",
+          "number": "議案第56号",
+          "title": "茅ヶ崎市職員給与条例の一部を改正する条例",
+          "result": "可決",
+          "vote": "賛成23・反対0",
+          "summary": "国家公務員に準じ、駐車場等を利用して通勤することを常例とする職員へ駐車場等に係る通勤手当を支給する改正。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.chigasaki.kanagawa.jp/_res/projects/default_project/_page_/001/066/639/R8t1_saiketsu_0324.pdf"
+        },
+        {
+          "id": "2026-regular1-62",
+          "number": "議案第57号",
+          "title": "茅ヶ崎市会計年度任用職員の報酬等に関する条例の一部を改正する条例",
+          "result": "可決",
+          "vote": "賛成23・反対0",
+          "summary": "短時間勤務会計年度任用職員へ駐車場等に係る費用を弁償する改正。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.chigasaki.kanagawa.jp/_res/projects/default_project/_page_/001/066/639/R8t1_saiketsu_0324.pdf"
+        },
+        {
+          "id": "2026-regular1-63",
+          "number": "議案第58号",
+          "title": "茅ヶ崎市立保育園条例の一部を改正する条例",
+          "result": "可決",
+          "vote": "賛成23・反対0",
+          "summary": "乳児等通園支援を茅ヶ崎市立鶴が台保育園で行うこと等を定める改正。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.chigasaki.kanagawa.jp/_res/projects/default_project/_page_/001/066/639/R8t1_saiketsu_0324.pdf"
+        },
+        {
+          "id": "2026-regular1-64",
+          "number": "議案第59号",
+          "title": "茅ヶ崎市消防団員等公務災害補償条例の一部を改正する条例",
+          "result": "可決",
+          "vote": "賛成23・反対0",
+          "summary": "政令改正に伴い非常勤消防団員等の損害補償に係る補償基礎額を改定する改正。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.chigasaki.kanagawa.jp/_res/projects/default_project/_page_/001/066/639/R8t1_saiketsu_0324.pdf"
+        },
+        {
+          "id": "2026-regular1-65",
+          "number": "議案第60号",
+          "title": "工事請負契約の締結について",
+          "result": "可決",
+          "vote": "賛成23・反対0",
+          "summary": "浜須賀中学校南棟大規模改修（建築）工事（その2）の契約で、契約額252,120,000円、相手方株式会社クワコー、竣工期限令和9年3月1日。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.chigasaki.kanagawa.jp/_res/projects/default_project/_page_/001/066/639/R8t1_saiketsu_0324.pdf"
+        },
+        {
+          "id": "2026-regular1-66",
+          "number": "議案第61号",
+          "title": "和解について",
+          "result": "可決",
+          "vote": "賛成23・反対0",
+          "summary": "公用車の事故について和解を成立させるもの。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.chigasaki.kanagawa.jp/_res/projects/default_project/_page_/001/066/639/R8t1_saiketsu_0324.pdf"
+        },
+        {
+          "id": "2026-regular1-67",
+          "number": "議案第62号",
+          "title": "和解について",
+          "result": "可決",
+          "vote": "賛成23・反対0",
+          "summary": "公用車の事故について和解を成立させるもの。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.chigasaki.kanagawa.jp/_res/projects/default_project/_page_/001/066/639/R8t1_saiketsu_0324.pdf"
+        },
+        {
+          "id": "2026-regular1-68",
+          "number": "議会議案第1号",
+          "title": "茅ヶ崎市議会議員の議員報酬及び費用弁償等に関する条例の一部を改正する条例",
+          "result": "可決",
+          "vote": "賛成23・反対0",
+          "summary": "議員報酬及び費用弁償等に関する条例の一部を改正する議会議案。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.chigasaki.kanagawa.jp/_res/projects/default_project/_page_/001/066/639/R8t1_saiketsu_0324.pdf"
+        },
+        {
+          "id": "2026-regular1-69",
+          "number": "議会議案第2号",
+          "title": "茅ヶ崎市議会会議規則の一部を改正する規則",
+          "result": "可決",
+          "vote": "賛成23・反対0",
+          "summary": "議会会議規則の一部を改正する議会議案。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.chigasaki.kanagawa.jp/_res/projects/default_project/_page_/001/066/639/R8t1_saiketsu_0324.pdf"
+        },
+        {
+          "id": "2026-regular1-70",
+          "number": "議会議案第3号",
+          "title": "茅ヶ崎市議会会議規則に係る情報通信技術の活用に関する規程",
+          "result": "可決",
+          "vote": "賛成23・反対0",
+          "summary": "会議規則に係る情報通信技術の活用に関する規程を定める議会議案。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.chigasaki.kanagawa.jp/_res/projects/default_project/_page_/001/066/639/R8t1_saiketsu_0324.pdf"
+        },
+        {
+          "id": "2026-regular1-71",
+          "number": "議会議案第4号",
+          "title": "茅ヶ崎市議会議員の請負の状況の公表に関する規程",
+          "result": "可決",
+          "vote": "賛成23・反対0",
+          "summary": "議員の請負の状況の公表に関する規程を定める議会議案。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.chigasaki.kanagawa.jp/_res/projects/default_project/_page_/001/066/639/R8t1_saiketsu_0324.pdf"
+        },
+        {
+          "id": "2026-regular1-72",
+          "number": "議会議案第5号",
+          "title": "茅ヶ崎市議会の所管に係る茅ヶ崎市行政手続等における情報通信の技術の利用に関する条例施行規程の一部を改正する告示",
+          "result": "可決",
+          "vote": "賛成23・反対0",
+          "summary": "議会所管の行政手続等における情報通信技術利用条例施行規程の一部を改正する告示の議会議案。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.chigasaki.kanagawa.jp/_res/projects/default_project/_page_/001/066/639/R8t1_saiketsu_0324.pdf"
+        },
+        {
+          "id": "2026-regular1-73",
+          "number": "諮問",
+          "title": "人権擁護委員の候補者の推薦について",
+          "result": "異議なし",
+          "vote": "賛成23・反対0",
+          "summary": "人権擁護委員の候補者の推薦について諮問され、異議なしとされたもの。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.chigasaki.kanagawa.jp/_res/projects/default_project/_page_/001/066/639/R8t1_saiketsu_0324.pdf"
+        },
+        {
+          "id": "2026-regular1-74",
+          "number": "報告第1号",
+          "title": "専決処分の報告について",
+          "result": "報告",
+          "summary": "香川小学校職員の運転する原動機付き自転車の接触事故に係る修理費賠償の専決処分（令和7年12月22日、損害賠償額294,793円）の報告。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.chigasaki.kanagawa.jp/_res/projects/default_project/_page_/001/066/639/R8t1_saiketsu_0324.pdf"
+        },
+        {
+          "id": "2026-regular1-75",
+          "number": "報告第2号",
+          "title": "専決処分の報告について",
+          "result": "報告",
+          "summary": "浜見平保育園地域育児センター内で保育中の児童があたり相手方が負傷した治療費等の専決処分（令和8年2月13日、損害賠償額8,000円）の報告。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.chigasaki.kanagawa.jp/_res/projects/default_project/_page_/001/066/639/R8t1_saiketsu_0324.pdf"
+        },
+        {
+          "id": "2026-regular1-76",
+          "number": "報告第3号",
+          "title": "専決処分の報告について",
+          "result": "報告",
+          "summary": "藤沢市辻堂神台二丁目の駐車場で資産税課職員が軽トラック降車時にドアが強風にあおられ相手方車両に接触した修理費等の専決処分（令和8年3月6日、損害賠償額213,873円）の報告。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.chigasaki.kanagawa.jp/_res/projects/default_project/_page_/001/066/639/R8t1_saiketsu_0324.pdf"
+        },
+        {
+          "id": "2026-regular1-77",
+          "number": "令和7年陳情第37号",
+          "title": "臓器移植に関わる不正な臓器取引や移植目的の渡航等を防止し、国民が知らずに犯罪に巻き込まれることを防ぐための環境整備等を求める意見書提出の陳情",
+          "result": "参考配布",
+          "summary": "市外から郵送された新規陳情で、参考配布とされたもの。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.chigasaki.kanagawa.jp/_res/projects/default_project/_page_/001/066/639/R8t1_saiketsu_0324.pdf"
+        },
+        {
+          "id": "2026-regular1-78",
+          "number": "令和7年陳情第38号",
+          "title": "国に国民の主食である米の価格を統制することを求める意見書の提出に関する陳情",
+          "result": "参考配布",
+          "summary": "市外から郵送された新規陳情で、参考配布とされたもの。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.chigasaki.kanagawa.jp/_res/projects/default_project/_page_/001/066/639/R8t1_saiketsu_0324.pdf"
+        }
+      ],
+      "questions": [
+        {
+          "member": "長谷川由美",
+          "faction": "絆・新政・新しい風",
+          "kind": "総括質疑",
+          "topic": "1 人口減少期でも元気で持続可能なまちであり続けることについて／2 デジタル技術の活用の実効性について／3 子どもの健やかな成長を支えることについて／4 経済活性化と魅力、にぎわいづくりについて／5 文化・スポーツによるコミュニティ創出と醸成について／6 超高齢社会への対応について／7 教育現場の課題について"
+        },
+        {
+          "member": "岡崎進",
+          "faction": "ちがさき自民クラブ",
+          "kind": "総括質疑",
+          "topic": "1 施政方針全般について／2 子どもが希望を持って健やかに成長し、次代を担う人が育つまちについて／3 地域が活力にあふれ、交流とにぎわいのあるまちについて／4 共に見守り支え合い誰もが健康に暮らすまちについて／5 誰もがいつでも学べ、生きがいを持って自分らしく暮らすまちについて／6 豊かな自然と共存し、心地よい生活環境のあるまちについて／7 安全で安心して暮らせる、強くしなやかなまちについて／8 利便性が高く、魅力的な都市空間が整うまちについて／9 将来都市像の実現に向けた行政経営について／10 これからの市政運営について"
+        },
+        {
+          "member": "花田慎",
+          "faction": "市民の声ちがさき",
+          "kind": "総括質疑",
+          "topic": "1 本市の財政の見通しについて／2 子どもが希望を持って健やかに成長し、次代を担う人が育つまちについて／3 地域が活力にあふれ、交流とにぎわいのあるまちについて／4 共に見守り支え合い誰もが健康に暮らすまちについて／5 誰もがいつでも学べ、生きがいを持って自分らしく暮らすまちについて／6 豊かな自然と共存し、心地よい生活環境のあるまちについて／7 安全で安心して暮らせる、強くしなやかなまちについて／8 利便性が高く、魅力的な都市空間が整うまちについて／9 将来都市像の実現に向けた行政経営について／10 これからの市政運営について／11 その他の主要事業について"
+        },
+        {
+          "member": "菊池雅介",
+          "faction": "公明ちがさき",
+          "kind": "総括質疑",
+          "topic": "1 令和8年度予算について／2 子どもが希望を持って健やかに成長し、次代を担う人が育つまちについて／3 地域が活力にあふれ、交流とにぎわいのあるまちについて／4 共に見守り支え合い誰もが健康に暮らすまちについて／5 誰もがいつでも学べ、生きがいを持って自分らしく暮らすまちについて／6 豊かな自然と共存し、心地よい生活環境のあるまちについて／7 安全で安心して暮らせる、強くしなやかなまちについて／8 利便性が高く、魅力的な都市空間が整うまちについて／9 将来都市像の実現に向けた行政経営について／10 これからの市政運営について"
+        },
+        {
+          "member": "藤本恵祐",
+          "faction": "ちがさき立憲クラブ",
+          "kind": "総括質疑",
+          "topic": "1 実施計画2025及び同2030について／2 人口減少への対応について／3 子どもが希望を持って健やかに成長し、次代を担う人が育つまちについて／4 地域が活力にあふれ、交流とにぎわいのあるまちについて／5 共に見守り支え合い誰もが健康に暮らすまちについて／6 誰もがいつでも学べ、生きがいを持って自分らしく暮らすまちについて／7 豊かな自然と共存し、心地よい生活環境のあるまちについて／8 安全で安心して暮らせる、強くしなやかなまちについて／9 利便性が高く、魅力的な都市空間が整うまちについて／10 将来都市像の実現に向けた行政経営について／11 これからの市政運営について"
+        },
+        {
+          "member": "柾木太郎",
+          "faction": "未来創生・湘風クラブ",
+          "kind": "総括質疑",
+          "topic": "1 施政方針の視点について／2 子どもが希望を持って健やかに成長し、次代を担う人が育つまちについて／3 地域が活力にあふれ、交流とにぎわいのあるまちについて／4 安全で安心して暮らせる、強くしなやかなまちについて／5 将来都市像の実現に向けた行政経営について"
+        },
+        {
+          "member": "金田俊信",
+          "faction": "日本共産党茅ヶ崎市議会議員団",
+          "kind": "総括質疑",
+          "topic": "1 学校給食について／2 介護事業者への支援について／3 茅ヶ崎海岸グランドプランの推進について"
+        },
+        {
+          "member": "杉本啓子",
+          "faction": "会派に属さない議員",
+          "kind": "総括質疑",
+          "topic": "1 茅ヶ崎市の安全・安心な都市空間について"
+        }
+      ],
+      "sourceUrls": [
+        "https://www.city.chigasaki.kanagawa.jp/gikai/1034992/1066639.html",
+        "https://www.city.chigasaki.kanagawa.jp/_res/projects/default_project/_page_/001/066/639/R8t1_saiketsu_0324.pdf",
+        "https://www.city.chigasaki.kanagawa.jp/_res/projects/default_project/_page_/001/066/639/soukatsu.pdf",
+        "https://www.city.chigasaki.kanagawa.jp/_res/projects/default_project/_page_/001/066/692/202602192.pdf",
+        "https://www.city.chigasaki.kanagawa.jp/_res/projects/default_project/_page_/001/066/804/20260312-2.pdf"
+      ]
+    },
+    {
+      "id": "2026-regular2",
+      "name": "令和8年第2回定例会",
+      "type": "定例会",
+      "startDate": "2026-06-08",
+      "endDate": "2026-06-29",
+      "status": "held",
+      "overview": "会期22日間。一般質問を行う会期で、補正予算、保育関係基準条例の改正、農業委員会委員14人の任命、千ノ川整備工事の契約変更、UR家賃減免実施と地方財政充実・強化の意見書2件などを審議した。議案等64件（議案39件・議会議案4件・報告12件・陳情9件）。",
+      "notes": "賛否数は公式採決結果PDFの議員別記号を数えたもので、議長（表決に加わらず）を除く表決参加23人で数えた。陳情は常任委員会審査結果（全会一致・賛成多数等）までで人数は数えていないため vote を省略した。報告は表決対象でないため vote を省略した。一般質問の質問者・通告項目・答弁要旨は、公式の一般質問通告一覧表PDFと議会だよりNo.237本文を直接取得できず（取得制限のため再試行せず）、公式資料で対応を確定できなかったため questions は空とした。非公式サイトでは補っていない。各議案の討論内容も同様に discussion を入れていない。意見が分かれたのは議会議案第8号（反対4）、議案第64号・第70号・第71号（反対2）、議案第98号（反対1）で、反対理由は未確認。",
+      "bills": [
+        {
+          "id": "2026-regular2-1",
+          "number": "議案第63号",
+          "title": "専決処分の承認について",
+          "result": "承認",
+          "vote": "賛成23・反対0",
+          "summary": "茅ヶ崎市市税条例改正の専決処分で、地方税法改正に伴い軽自動車税の環境性能割を廃止し、利便性等向上改修工事が行われた家屋に対する固定資産税等の減額割合を定める等。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.chigasaki.kanagawa.jp/_res/projects/default_project/_page_/001/067/452/R8t2_saiketsu_0629.pdf"
+        },
+        {
+          "id": "2026-regular2-2",
+          "number": "議案第64号",
+          "title": "専決処分の承認について",
+          "result": "承認",
+          "vote": "賛成21・反対2",
+          "summary": "茅ヶ崎市病院事業の設置等に関する条例改正の専決処分で、保険外併用療養費に係る費用額算定方法の改正に伴い、患者希望による先発医薬品処方等について徴収する費用額を引き上げたもの。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.chigasaki.kanagawa.jp/_res/projects/default_project/_page_/001/067/452/R8t2_saiketsu_0629.pdf"
+        },
+        {
+          "id": "2026-regular2-3",
+          "number": "議案第65号",
+          "title": "令和8年度茅ヶ崎市一般会計補正予算（第1号）",
+          "result": "可決",
+          "vote": "賛成23・反対0",
+          "summary": "62,096千円を追加し総額97,112,096千円とするもの。民生委員関係経費、指定ごみ袋作製コスト上昇に伴う清掃総務管理経費、千ノ川整備事業費等を含む。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.chigasaki.kanagawa.jp/_res/projects/default_project/_page_/001/067/452/R8t2_saiketsu_0629.pdf"
+        },
+        {
+          "id": "2026-regular2-4",
+          "number": "議案第66号",
+          "title": "令和8年度茅ヶ崎市一般会計補正予算（第2号）",
+          "result": "可決",
+          "vote": "賛成23・反対0",
+          "summary": "525,052千円を追加し総額97,637,148千円とするもの。生活保護扶助費（追加給付）410,000千円、柳島スポーツ公園管理運営経費、茅ヶ崎海岸グランドプラン推進事業費等を含む。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.chigasaki.kanagawa.jp/_res/projects/default_project/_page_/001/067/452/R8t2_saiketsu_0629.pdf"
+        },
+        {
+          "id": "2026-regular2-5",
+          "number": "議案第67号",
+          "title": "茅ヶ崎市行政手続条例の一部を改正する条例",
+          "result": "可決",
+          "vote": "賛成23・反対0",
+          "summary": "行政手続法改正に鑑み、聴聞・弁明機会付与手続における公示方法を改める改正。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.chigasaki.kanagawa.jp/_res/projects/default_project/_page_/001/067/452/R8t2_saiketsu_0629.pdf"
+        },
+        {
+          "id": "2026-regular2-6",
+          "number": "議案第68号",
+          "title": "行政手続における特定の個人を識別するための番号の利用等に関する法律に基づく個人番号の利用及び特定個人情報の提供に関する条例の一部を改正する条例",
+          "result": "可決",
+          "vote": "賛成23・反対0",
+          "summary": "準法定事務・準法定事務処理者を定める命令制定に伴う規定整備。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.chigasaki.kanagawa.jp/_res/projects/default_project/_page_/001/067/452/R8t2_saiketsu_0629.pdf"
+        },
+        {
+          "id": "2026-regular2-7",
+          "number": "議案第69号",
+          "title": "茅ヶ崎市印鑑条例の一部を改正する条例",
+          "result": "可決",
+          "vote": "賛成23・反対0",
+          "summary": "出入国管理及び難民認定法等の改正に伴う規定整備。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.chigasaki.kanagawa.jp/_res/projects/default_project/_page_/001/067/452/R8t2_saiketsu_0629.pdf"
+        },
+        {
+          "id": "2026-regular2-8",
+          "number": "議案第70号",
+          "title": "茅ヶ崎市特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部を改正する条例",
+          "result": "可決",
+          "vote": "賛成21・反対2",
+          "summary": "基準改正に伴い、満3歳以上限定小規模保育事業に係る利用定員等の基準を定める改正。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.chigasaki.kanagawa.jp/_res/projects/default_project/_page_/001/067/452/R8t2_saiketsu_0629.pdf"
+        },
+        {
+          "id": "2026-regular2-9",
+          "number": "議案第71号",
+          "title": "茅ヶ崎市家庭的保育事業等の設備及び運営に関する基準を定める条例の一部を改正する条例",
+          "result": "可決",
+          "vote": "賛成21・反対2",
+          "summary": "小規模型保育事業所A型等に勤務する保育士数の算定基準を緩和し、児童対象性暴力等防止措置に係る基準を定める等の改正。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.chigasaki.kanagawa.jp/_res/projects/default_project/_page_/001/067/452/R8t2_saiketsu_0629.pdf"
+        },
+        {
+          "id": "2026-regular2-10",
+          "number": "議案第72号",
+          "title": "茅ヶ崎市乳児等通園支援事業の設備及び運営に関する基準を定める条例の一部を改正する条例",
+          "result": "可決",
+          "vote": "賛成23・反対0",
+          "summary": "児童対象性暴力等防止措置に係る基準を定める改正。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.chigasaki.kanagawa.jp/_res/projects/default_project/_page_/001/067/452/R8t2_saiketsu_0629.pdf"
+        },
+        {
+          "id": "2026-regular2-11",
+          "number": "議案第73号",
+          "title": "茅ヶ崎市国民健康保険条例の一部を改正する条例",
+          "result": "可決",
+          "vote": "賛成23・反対0",
+          "summary": "東日本大震災により被害を受けた者に係る保険料減免特例措置の期間を延長する改正。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.chigasaki.kanagawa.jp/_res/projects/default_project/_page_/001/067/452/R8t2_saiketsu_0629.pdf"
+        },
+        {
+          "id": "2026-regular2-12",
+          "number": "議案第74号",
+          "title": "茅ヶ崎市介護保険条例の一部を改正する条例",
+          "result": "可決",
+          "vote": "賛成23・反対0",
+          "summary": "令和8年度分の介護保険料減免に係る特例を定める改正。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.chigasaki.kanagawa.jp/_res/projects/default_project/_page_/001/067/452/R8t2_saiketsu_0629.pdf"
+        },
+        {
+          "id": "2026-regular2-13",
+          "number": "議案第75号",
+          "title": "茅ヶ崎市営住宅条例の一部を改正する条例",
+          "result": "可決",
+          "vote": "賛成23・反対0",
+          "summary": "香川住宅の一部解体に伴う規定整備。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.chigasaki.kanagawa.jp/_res/projects/default_project/_page_/001/067/452/R8t2_saiketsu_0629.pdf"
+        },
+        {
+          "id": "2026-regular2-14",
+          "number": "議案第76号",
+          "title": "農業委員会委員の任命について",
+          "result": "同意",
+          "vote": "賛成23・反対0",
+          "summary": "農業委員会委員に池杉隆司氏を任命するもの。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.chigasaki.kanagawa.jp/_res/projects/default_project/_page_/001/067/452/R8t2_saiketsu_0629.pdf"
+        },
+        {
+          "id": "2026-regular2-15",
+          "number": "議案第77号",
+          "title": "農業委員会委員の任命について",
+          "result": "同意",
+          "vote": "賛成23・反対0",
+          "summary": "農業委員会委員に石井修氏を任命するもの。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.chigasaki.kanagawa.jp/_res/projects/default_project/_page_/001/067/452/R8t2_saiketsu_0629.pdf"
+        },
+        {
+          "id": "2026-regular2-16",
+          "number": "議案第78号",
+          "title": "農業委員会委員の任命について",
+          "result": "同意",
+          "vote": "賛成23・反対0",
+          "summary": "農業委員会委員に石井保氏を任命するもの。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.chigasaki.kanagawa.jp/_res/projects/default_project/_page_/001/067/452/R8t2_saiketsu_0629.pdf"
+        },
+        {
+          "id": "2026-regular2-17",
+          "number": "議案第79号",
+          "title": "農業委員会委員の任命について",
+          "result": "同意",
+          "vote": "賛成23・反対0",
+          "summary": "農業委員会委員に市川テルエ氏を任命するもの。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.chigasaki.kanagawa.jp/_res/projects/default_project/_page_/001/067/452/R8t2_saiketsu_0629.pdf"
+        },
+        {
+          "id": "2026-regular2-18",
+          "number": "議案第80号",
+          "title": "農業委員会委員の任命について",
+          "result": "同意",
+          "vote": "賛成23・反対0",
+          "summary": "農業委員会委員に岩壁俊彦氏を任命するもの。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.chigasaki.kanagawa.jp/_res/projects/default_project/_page_/001/067/452/R8t2_saiketsu_0629.pdf"
+        },
+        {
+          "id": "2026-regular2-19",
+          "number": "議案第81号",
+          "title": "農業委員会委員の任命について",
+          "result": "同意",
+          "vote": "賛成23・反対0",
+          "summary": "農業委員会委員に大竹孝一氏を任命するもの。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.chigasaki.kanagawa.jp/_res/projects/default_project/_page_/001/067/452/R8t2_saiketsu_0629.pdf"
+        },
+        {
+          "id": "2026-regular2-20",
+          "number": "議案第82号",
+          "title": "農業委員会委員の任命について",
+          "result": "同意",
+          "vote": "賛成23・反対0",
+          "summary": "農業委員会委員に岡本重雄氏を任命するもの。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.chigasaki.kanagawa.jp/_res/projects/default_project/_page_/001/067/452/R8t2_saiketsu_0629.pdf"
+        },
+        {
+          "id": "2026-regular2-21",
+          "number": "議案第83号",
+          "title": "農業委員会委員の任命について",
+          "result": "同意",
+          "vote": "賛成23・反対0",
+          "summary": "農業委員会委員に柿澤博氏を任命するもの。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.chigasaki.kanagawa.jp/_res/projects/default_project/_page_/001/067/452/R8t2_saiketsu_0629.pdf"
+        },
+        {
+          "id": "2026-regular2-22",
+          "number": "議案第84号",
+          "title": "農業委員会委員の任命について",
+          "result": "同意",
+          "vote": "賛成23・反対0",
+          "summary": "農業委員会委員に川島忠氏を任命するもの。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.chigasaki.kanagawa.jp/_res/projects/default_project/_page_/001/067/452/R8t2_saiketsu_0629.pdf"
+        },
+        {
+          "id": "2026-regular2-23",
+          "number": "議案第85号",
+          "title": "農業委員会委員の任命について",
+          "result": "同意",
+          "vote": "賛成23・反対0",
+          "summary": "農業委員会委員に齋藤和子氏を任命するもの。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.chigasaki.kanagawa.jp/_res/projects/default_project/_page_/001/067/452/R8t2_saiketsu_0629.pdf"
+        },
+        {
+          "id": "2026-regular2-24",
+          "number": "議案第86号",
+          "title": "農業委員会委員の任命について",
+          "result": "同意",
+          "vote": "賛成23・反対0",
+          "summary": "農業委員会委員に杉本剛昭氏を任命するもの。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.chigasaki.kanagawa.jp/_res/projects/default_project/_page_/001/067/452/R8t2_saiketsu_0629.pdf"
+        },
+        {
+          "id": "2026-regular2-25",
+          "number": "議案第87号",
+          "title": "農業委員会委員の任命について",
+          "result": "同意",
+          "vote": "賛成23・反対0",
+          "summary": "農業委員会委員に高橋芳嗣氏を任命するもの。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.chigasaki.kanagawa.jp/_res/projects/default_project/_page_/001/067/452/R8t2_saiketsu_0629.pdf"
+        },
+        {
+          "id": "2026-regular2-26",
+          "number": "議案第88号",
+          "title": "農業委員会委員の任命について",
+          "result": "同意",
+          "vote": "賛成23・反対0",
+          "summary": "農業委員会委員に原田勝幸氏を任命するもの。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.chigasaki.kanagawa.jp/_res/projects/default_project/_page_/001/067/452/R8t2_saiketsu_0629.pdf"
+        },
+        {
+          "id": "2026-regular2-27",
+          "number": "議案第89号",
+          "title": "農業委員会委員の任命について",
+          "result": "同意",
+          "vote": "賛成23・反対0",
+          "summary": "農業委員会委員に吉田恵子氏を任命するもの。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.chigasaki.kanagawa.jp/_res/projects/default_project/_page_/001/067/452/R8t2_saiketsu_0629.pdf"
+        },
+        {
+          "id": "2026-regular2-28",
+          "number": "議案第90号",
+          "title": "工事請負契約の変更について",
+          "result": "可決",
+          "vote": "賛成23・反対0",
+          "summary": "浜園橋橋りょう整備工事（護岸工）の竣工期限を令和8年7月31日から令和8年12月25日へ変更するもの。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.chigasaki.kanagawa.jp/_res/projects/default_project/_page_/001/067/452/R8t2_saiketsu_0629.pdf"
+        },
+        {
+          "id": "2026-regular2-29",
+          "number": "議案第91号",
+          "title": "指定管理者の指定について",
+          "result": "可決",
+          "vote": "賛成23・反対0",
+          "summary": "松林コミュニティセンターの指定管理者に松林地区まちぢから協議会を指定するもの。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.chigasaki.kanagawa.jp/_res/projects/default_project/_page_/001/067/452/R8t2_saiketsu_0629.pdf"
+        },
+        {
+          "id": "2026-regular2-30",
+          "number": "議案第92号",
+          "title": "権利の放棄について",
+          "result": "可決",
+          "vote": "賛成23・反対0",
+          "summary": "遺言者の相続財産について遺贈を受ける権利を放棄するもの。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.chigasaki.kanagawa.jp/_res/projects/default_project/_page_/001/067/452/R8t2_saiketsu_0629.pdf"
+        },
+        {
+          "id": "2026-regular2-31",
+          "number": "議案第93号",
+          "title": "和解について",
+          "result": "可決",
+          "vote": "賛成23・反対0",
+          "summary": "公用車の事故について和解を成立させるもの。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.chigasaki.kanagawa.jp/_res/projects/default_project/_page_/001/067/452/R8t2_saiketsu_0629.pdf"
+        },
+        {
+          "id": "2026-regular2-32",
+          "number": "議案第94号",
+          "title": "和解について",
+          "result": "可決",
+          "vote": "賛成23・反対0",
+          "summary": "公用車の事故について和解を成立させるもの。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.chigasaki.kanagawa.jp/_res/projects/default_project/_page_/001/067/452/R8t2_saiketsu_0629.pdf"
+        },
+        {
+          "id": "2026-regular2-33",
+          "number": "議案第95号",
+          "title": "和解について",
+          "result": "可決",
+          "vote": "賛成23・反対0",
+          "summary": "土地売買契約に基づく履行の追完について和解を成立させるもの。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.chigasaki.kanagawa.jp/_res/projects/default_project/_page_/001/067/452/R8t2_saiketsu_0629.pdf"
+        },
+        {
+          "id": "2026-regular2-34",
+          "number": "議案第96号",
+          "title": "市道路線の廃止について",
+          "result": "可決",
+          "vote": "賛成23・反対0",
+          "summary": "西久保地内で一般交通の用に供する必要がなくなった市道5185号線を廃止するもの。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.chigasaki.kanagawa.jp/_res/projects/default_project/_page_/001/067/452/R8t2_saiketsu_0629.pdf"
+        },
+        {
+          "id": "2026-regular2-35",
+          "number": "議案第97号",
+          "title": "市道路線の認定について",
+          "result": "可決",
+          "vote": "賛成23・反対0",
+          "summary": "今宿地内で築造され本市に帰属した道路を市道5808号線として認定するもの。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.chigasaki.kanagawa.jp/_res/projects/default_project/_page_/001/067/452/R8t2_saiketsu_0629.pdf"
+        },
+        {
+          "id": "2026-regular2-36",
+          "number": "議案第98号",
+          "title": "令和8年度茅ヶ崎市一般会計補正予算（第3号）",
+          "result": "可決",
+          "vote": "賛成22・反対1",
+          "summary": "25,557千円を追加し総額97,662,705千円とするもの。アーバンスポーツ推進事業費25,557千円とアーバンスポーツ施設整備事業債12,100千円等を含む。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.chigasaki.kanagawa.jp/_res/projects/default_project/_page_/001/067/452/R8t2_saiketsu_0629.pdf"
+        },
+        {
+          "id": "2026-regular2-37",
+          "number": "議案第99号",
+          "title": "令和8年度茅ヶ崎市病院事業会計補正予算（第1号）",
+          "result": "可決",
+          "vote": "賛成23・反対0",
+          "summary": "収益的収入に2,963千円を追加して14,579,425千円、収益的支出に2,244千円を追加して15,705,312千円とするもの。医師給等の職員給与費を含む。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.chigasaki.kanagawa.jp/_res/projects/default_project/_page_/001/067/452/R8t2_saiketsu_0629.pdf"
+        },
+        {
+          "id": "2026-regular2-38",
+          "number": "議案第100号",
+          "title": "工事請負契約の変更について",
+          "result": "可決",
+          "vote": "賛成23・反対0",
+          "summary": "令和7年度準用河川千ノ川整備工事の契約金額を789,800,000円から864,184,200円へ、竣工期限を令和8年10月30日から令和9年3月31日へ変更するもの。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.chigasaki.kanagawa.jp/_res/projects/default_project/_page_/001/067/452/R8t2_saiketsu_0629.pdf"
+        },
+        {
+          "id": "2026-regular2-39",
+          "number": "議案第101号",
+          "title": "工事請負契約の変更について",
+          "result": "可決",
+          "vote": "賛成23・反対0",
+          "summary": "（仮称）松林地区地域集会施設建設（建築）工事の竣工期限を令和8年7月29日から令和8年8月31日へ変更するもの。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.chigasaki.kanagawa.jp/_res/projects/default_project/_page_/001/067/452/R8t2_saiketsu_0629.pdf"
+        },
+        {
+          "id": "2026-regular2-40",
+          "number": "議会議案第6号",
+          "title": "特別委員会の設置について",
+          "result": "可決",
+          "vote": "賛成23・反対0",
+          "summary": "前年度決算事業評価特別委員会（付議事件は選択事業評価に関すること、委員定数23人、審査終了まで閉会中も審査・調査可）を設置するもの。決算審査の充実と翌年度予算審査への反映を目的とする。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.chigasaki.kanagawa.jp/_res/projects/default_project/_page_/001/067/452/R8t2_saiketsu_0629.pdf"
+        },
+        {
+          "id": "2026-regular2-41",
+          "number": "議会議案第7号",
+          "title": "茅ヶ崎市議会の個人情報の保護に関する条例施行規程の一部を改正する告示",
+          "result": "可決",
+          "vote": "賛成23・反対0",
+          "summary": "議会の個人情報保護に関する条例施行規程の一部を改正する告示の議会議案。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.chigasaki.kanagawa.jp/_res/projects/default_project/_page_/001/067/452/R8t2_saiketsu_0629.pdf"
+        },
+        {
+          "id": "2026-regular2-42",
+          "number": "議会議案第8号",
+          "title": "独立行政法人都市再生機構法第25条第4項の規定に基づく家賃減免の実施に関する意見書",
+          "result": "可決",
+          "vote": "賛成19・反対4",
+          "summary": "独立行政法人都市再生機構法第25条第4項に基づく家賃減免の実施を求める意見書。対応する陳情第9号も採択された。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.chigasaki.kanagawa.jp/_res/projects/default_project/_page_/001/067/452/R8t2_saiketsu_0629.pdf"
+        },
+        {
+          "id": "2026-regular2-43",
+          "number": "議会議案第9号",
+          "title": "地方財政の充実・強化を求める意見書",
+          "result": "可決",
+          "vote": "賛成23・反対0",
+          "summary": "地方財政の充実・強化を求める意見書。対応する陳情第7号も採択された。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.chigasaki.kanagawa.jp/_res/projects/default_project/_page_/001/067/452/R8t2_saiketsu_0629.pdf"
+        },
+        {
+          "id": "2026-regular2-44",
+          "number": "報告第4号",
+          "title": "茅ヶ崎市土地開発公社の経営状況について",
+          "result": "報告",
+          "summary": "令和7年度事業報告・収支計算と令和8年度事業計画・予算実施計画の報告。用地取得・売却ともになし。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.chigasaki.kanagawa.jp/_res/projects/default_project/_page_/001/067/452/R8t2_saiketsu_0629.pdf"
+        },
+        {
+          "id": "2026-regular2-45",
+          "number": "報告第5号",
+          "title": "公益財団法人茅ヶ崎市文化・スポーツ振興財団の経営状況について",
+          "result": "報告",
+          "summary": "令和7年度事業報告・正味財産増減計算と令和8年度事業計画・収支予算の報告。芸術文化振興、スポーツ健康増進・振興等の公益目的事業を実施。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.chigasaki.kanagawa.jp/_res/projects/default_project/_page_/001/067/452/R8t2_saiketsu_0629.pdf"
+        },
+        {
+          "id": "2026-regular2-46",
+          "number": "報告第6号",
+          "title": "土地信託の事務処理状況について",
+          "result": "報告",
+          "summary": "三菱UFJ信託銀行から令和7年度事業実績・令和8年度事業計画の書類提出を受け報告するもの。信託建物の賃貸契約管理・収支管理・総合管理を実施。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.chigasaki.kanagawa.jp/_res/projects/default_project/_page_/001/067/452/R8t2_saiketsu_0629.pdf"
+        },
+        {
+          "id": "2026-regular2-47",
+          "number": "報告第7号",
+          "title": "令和7年度茅ヶ崎市一般会計予算の継続費繰越計算書について",
+          "result": "報告",
+          "summary": "松林地区地域集会施設整備、浜園橋橋りょう整備、浜須賀中学校南棟大規模改修等の翌年度逓次繰越額の報告。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.chigasaki.kanagawa.jp/_res/projects/default_project/_page_/001/067/452/R8t2_saiketsu_0629.pdf"
+        },
+        {
+          "id": "2026-regular2-48",
+          "number": "報告第8号",
+          "title": "令和7年度茅ヶ崎市一般会計予算の繰越明許費繰越計算書について",
+          "result": "報告",
+          "summary": "情報化推進、物価高騰対応重点支援、道路・学校施設整備等の翌年度繰越額の報告。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.chigasaki.kanagawa.jp/_res/projects/default_project/_page_/001/067/452/R8t2_saiketsu_0629.pdf"
+        },
+        {
+          "id": "2026-regular2-49",
+          "number": "報告第9号",
+          "title": "令和7年度茅ヶ崎市公共下水道事業会計予算の繰越計算書について",
+          "result": "報告",
+          "summary": "雨水・汚水施設整備、長寿命化、地震対策、中島ポンプ場整備等の翌年度繰越額の報告。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.chigasaki.kanagawa.jp/_res/projects/default_project/_page_/001/067/452/R8t2_saiketsu_0629.pdf"
+        },
+        {
+          "id": "2026-regular2-50",
+          "number": "報告第10号",
+          "title": "令和7年度茅ヶ崎市病院事業会計予算の繰越計算書について",
+          "result": "報告",
+          "summary": "物品等補給管理経費（窓付封筒作成業務）176,000円の翌年度繰越の報告。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.chigasaki.kanagawa.jp/_res/projects/default_project/_page_/001/067/452/R8t2_saiketsu_0629.pdf"
+        },
+        {
+          "id": "2026-regular2-51",
+          "number": "報告第11号",
+          "title": "専決処分の報告について",
+          "result": "報告",
+          "summary": "環境事業センター職員運転のごみ収集車が後退時に車止めポールへ接触した損害賠償の専決処分（令和8年3月25日、220,000円）の報告。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.chigasaki.kanagawa.jp/_res/projects/default_project/_page_/001/067/452/R8t2_saiketsu_0629.pdf"
+        },
+        {
+          "id": "2026-regular2-52",
+          "number": "報告第12号",
+          "title": "専決処分の報告について",
+          "result": "報告",
+          "summary": "ごみ収集車が交差点右折時に相手方塀へ接触した損害賠償の専決処分（令和8年5月12日、72,300円）の報告。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.chigasaki.kanagawa.jp/_res/projects/default_project/_page_/001/067/452/R8t2_saiketsu_0629.pdf"
+        },
+        {
+          "id": "2026-regular2-53",
+          "number": "報告第13号",
+          "title": "専決処分の報告について",
+          "result": "報告",
+          "summary": "ごみ収集車が対向車を避ける際に車庫雨どいへ接触した損害賠償の専決処分（令和8年5月12日、67,100円）の報告。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.chigasaki.kanagawa.jp/_res/projects/default_project/_page_/001/067/452/R8t2_saiketsu_0629.pdf"
+        },
+        {
+          "id": "2026-regular2-54",
+          "number": "報告第14号",
+          "title": "専決処分の報告について",
+          "result": "報告",
+          "summary": "道路反射鏡転倒により相手方車両が損害を受けた損害賠償の専決処分（令和8年5月14日、304,000円）の報告。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.chigasaki.kanagawa.jp/_res/projects/default_project/_page_/001/067/452/R8t2_saiketsu_0629.pdf"
+        },
+        {
+          "id": "2026-regular2-55",
+          "number": "報告第15号",
+          "title": "専決処分の報告について",
+          "result": "報告",
+          "summary": "介護保険課職員運転の原動機付自転車が国道1号走行中に対向車線から右折してきた軽自動車と衝突した修理費賠償の専決処分（令和8年6月12日、損害賠償額25,540円）の報告。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.chigasaki.kanagawa.jp/_res/projects/default_project/_page_/001/067/452/R8t2_saiketsu_0629.pdf"
+        },
+        {
+          "id": "2026-regular2-56",
+          "number": "陳情第1号",
+          "title": "mRNAワクチン（レプリコンワクチンを含む）接種事業中止の意見書提出を求める陳情書",
+          "result": "参考配布",
+          "summary": "市外から郵送された新規陳情で、参考配布とされたもの。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.chigasaki.kanagawa.jp/_res/projects/default_project/_page_/001/067/452/R8t2_saiketsu_0629.pdf"
+        },
+        {
+          "id": "2026-regular2-57",
+          "number": "陳情第2号",
+          "title": "期末勤勉手当の査定に、他の職員が育児休業や介護休暇等をカバーした場合の加算をしないよう求める陳情",
+          "result": "不採択（総務常任委員会、全会一致）",
+          "summary": "総務常任委員会で全会一致により不採択とされた陳情。委員会審査の賛否人数は公表資料で数えていない。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.chigasaki.kanagawa.jp/_res/projects/default_project/_page_/001/067/452/R8t2_saiketsu_0629.pdf"
+        },
+        {
+          "id": "2026-regular2-58",
+          "number": "陳情第3号",
+          "title": "公立中学校における平和教育及び校外学習の政治的中立性と安全確保を求める陳情",
+          "result": "不採択（文化教育常任委員会、全会一致）",
+          "summary": "文化教育常任委員会で全会一致により不採択とされた陳情。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.chigasaki.kanagawa.jp/_res/projects/default_project/_page_/001/067/452/R8t2_saiketsu_0629.pdf"
+        },
+        {
+          "id": "2026-regular2-59",
+          "number": "陳情第4号",
+          "title": "寒川南IC周辺地区の土地利用転換に関する陳情",
+          "result": "取り下げ承認（都市経済常任委員会）",
+          "summary": "都市経済常任委員会で取り下げが承認された陳情。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.chigasaki.kanagawa.jp/_res/projects/default_project/_page_/001/067/452/R8t2_saiketsu_0629.pdf"
+        },
+        {
+          "id": "2026-regular2-60",
+          "number": "陳情第5号",
+          "title": "湘南ライフタウンにおける防災対策に関する陳情書",
+          "result": "採択（総務常任委員会、全会一致）",
+          "summary": "総務常任委員会で全会一致により採択され、処理の経過及び結果の報告請求の措置がとられた陳情。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.chigasaki.kanagawa.jp/_res/projects/default_project/_page_/001/067/452/R8t2_saiketsu_0629.pdf"
+        },
+        {
+          "id": "2026-regular2-61",
+          "number": "陳情第6号",
+          "title": "あはき・柔整広告ガイドラインの適正かつ積極的な運用を求める陳情",
+          "result": "採択（環境厚生常任委員会、賛成多数）",
+          "summary": "環境厚生常任委員会で賛成多数により採択され、処理の経過及び結果の報告請求の措置がとられた陳情。賛否人数は公表資料で数えていない。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.chigasaki.kanagawa.jp/_res/projects/default_project/_page_/001/067/452/R8t2_saiketsu_0629.pdf"
+        },
+        {
+          "id": "2026-regular2-62",
+          "number": "陳情第7号",
+          "title": "地方財政の充実・強化を求める意見書を国に提出することを求める陳情書",
+          "result": "採択（総務常任委員会、全会一致）",
+          "summary": "総務常任委員会で全会一致により採択され、議会議案第9号の意見書可決に対応する陳情。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.chigasaki.kanagawa.jp/_res/projects/default_project/_page_/001/067/452/R8t2_saiketsu_0629.pdf"
+        },
+        {
+          "id": "2026-regular2-63",
+          "number": "陳情第8号",
+          "title": "国に非核三原則の厳守を求める意見書の提出を求める陳情",
+          "result": "不採択（文化教育常任委員会、全会一致）",
+          "summary": "文化教育常任委員会で全会一致により不採択とされた陳情。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.chigasaki.kanagawa.jp/_res/projects/default_project/_page_/001/067/452/R8t2_saiketsu_0629.pdf"
+        },
+        {
+          "id": "2026-regular2-64",
+          "number": "陳情第9号",
+          "title": "国等に対し独立行政法人都市再生機構法第25条4項の規定に基づく家賃減免の実施に関する意見書提出を求める陳情",
+          "result": "採択（都市経済常任委員会、賛成多数）",
+          "summary": "都市経済常任委員会で賛成多数により採択され、議会議案第8号の意見書可決（賛成19・反対4）に対応する陳情。委員会審査の賛否人数は数えていない。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.chigasaki.kanagawa.jp/_res/projects/default_project/_page_/001/067/452/R8t2_saiketsu_0629.pdf"
+        }
+      ],
+      "questions": [],
+      "sourceUrls": [
+        "https://www.city.chigasaki.kanagawa.jp/_res/projects/default_project/_page_/001/067/452/R8t2_saiketsu_0629.pdf",
+        "https://www.city.chigasaki.kanagawa.jp/_res/projects/default_project/_page_/001/067/487/20260603-1.pdf",
+        "http://www.city.chigasaki.kanagawa.jp/_res/projects/default_project/_page_/001/067/678/20260619-3.pdf",
+        "https://www.city.chigasaki.kanagawa.jp/_res/projects/default_project/_page_/001/067/452/R8t2_chinnjyou_0601.pdf",
+        "http://www.city.chigasaki.kanagawa.jp/_res/projects/default_project/_page_/001/067/452/0625.pdf",
+        "https://www.city.chigasaki.kanagawa.jp/_res/projects/default_project/_page_/001/067/452/R8t2_gikaigian_06.pdf",
+        "https://www.city.chigasaki.kanagawa.jp/_res/projects/default_project/_page_/001/067/452/R8t2_gikaigian_0626.pdf",
+        "https://www.city.chigasaki.kanagawa.jp/_res/projects/default_project/_page_/001/067/452/R8t2_youshi_0601.pdf",
+        "https://www.city.chigasaki.kanagawa.jp/_res/projects/default_project/_page_/001/001/081/0731.pdf"
+      ]
+    },
+    {
+      "id": "2026-regular3",
+      "name": "令和8年第3回定例会",
+      "type": "定例会",
+      "startDate": "2026-08-31",
+      "endDate": "2026-09-30",
+      "status": "held",
+      "overview": "会期は令和8年8月31日から9月30日までの31日間。一般質問は8月31日から9月3日に15人が行った。令和7年度決算認定7件、補正予算5件、条例改正6件、非核三原則に関する意見書などが審議され、採決結果は9月30日付で公表されている。",
+      "notes": "議員別賛否は公式採決結果表で公表されており、議長（岸正明）は表決に加わらないため賛否数は議長を除く24人分を数えた。陳情第12〜14号の結果は委員会審査結果一覧表による。答弁要旨は議会だより238号の一般質問欄が縦書きで本文抽出が判読困難だったため answerSummary は付けていない。討論は議会だよりで確認できた範囲のみ記載した。",
+      "bills": [
+        {
+          "id": "2026-regular3-1",
+          "number": "議案第102号",
+          "title": "令和8年度茅ヶ崎市一般会計補正予算（第4号）",
+          "result": "可決",
+          "summary": "歳入歳出に82,888千円を追加。物価高騰対応重点支援（農業・商工）、橋りょう長寿命化、屋内温水プール修繕、養育医療給付などが主な内容。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.chigasaki.kanagawa.jp/_res/projects/default_project/_page_/001/068/465/20260828-1.pdf",
+          "vote": "賛成24・反対0",
+          "discussion": "議会だより238号では、都市経済常任委員会で農具・肥料等への農業支援や商品券・物流支援、文化教育常任委員会で屋内温水プール外壁等修繕が質疑され、いずれも全会一致と報告された。"
+        },
+        {
+          "id": "2026-regular3-2",
+          "number": "議案第103号",
+          "title": "令和8年度茅ヶ崎市一般会計補正予算（第5号）",
+          "result": "可決",
+          "summary": "歳入歳出に180,351千円を追加。システム標準化、後期高齢者医療広域連合関係経費、浜園橋整備、母子・父子家庭高等職業訓練促進給付金などが主な内容。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.chigasaki.kanagawa.jp/_res/projects/default_project/_page_/001/068/465/20260828-1.pdf",
+          "vote": "賛成22・反対2",
+          "discussion": "議会だより238号では、環境厚生常任委員会で認知症あんしんガイド改訂、文化教育常任委員会で高等職業訓練促進給付金の増額が質疑され全会一致と報告されたが、本会議採決では反対2があった。"
+        },
+        {
+          "id": "2026-regular3-3",
+          "number": "議案第104号",
+          "title": "令和8年度茅ヶ崎市国民健康保険事業特別会計補正予算（第1号）",
+          "result": "可決",
+          "summary": "歳入歳出に30,580千円を追加し、一般管理経費と返還金を計上するもの。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.chigasaki.kanagawa.jp/_res/projects/default_project/_page_/001/068/465/20260828-1.pdf",
+          "vote": "賛成24・反対0"
+        },
+        {
+          "id": "2026-regular3-4",
+          "number": "議案第105号",
+          "title": "令和8年度茅ヶ崎市後期高齢者医療事業特別会計補正予算（第1号）",
+          "result": "可決",
+          "summary": "歳入歳出に154,458千円を追加し、後期高齢者医療広域連合納付金を増額するもの。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.chigasaki.kanagawa.jp/_res/projects/default_project/_page_/001/068/465/20260828-1.pdf",
+          "vote": "賛成24・反対0"
+        },
+        {
+          "id": "2026-regular3-5",
+          "number": "議案第106号",
+          "title": "令和8年度茅ヶ崎市介護保険事業特別会計補正予算（第1号）",
+          "result": "可決",
+          "summary": "歳入歳出に647,999千円を追加し、介護保険運営基金積立金515,089千円や償還金などを計上するもの。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.chigasaki.kanagawa.jp/_res/projects/default_project/_page_/001/068/465/20260828-1.pdf",
+          "vote": "賛成24・反対0",
+          "discussion": "議会だより238号では、環境厚生常任委員会で介護保険運営基金積立金の増額理由等が質疑され、全会一致と報告された。"
+        },
+        {
+          "id": "2026-regular3-6",
+          "number": "議案第107号",
+          "title": "茅ヶ崎市市税条例の一部を改正する条例",
+          "result": "可決",
+          "summary": "地方税法改正に伴い、家屋・償却資産に係る固定資産税の免税点を改め、個人市民税の住宅借入金等特別税額控除の適用期限を延長する等。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.chigasaki.kanagawa.jp/_res/projects/default_project/_page_/001/068/465/20260828-1.pdf",
+          "vote": "賛成22・反対2",
+          "discussion": "議会だより238号の討論では、特定暗号資産の取引利益を分離課税として税率を極端に低くすることは容認できないとの反対意見と、納税者の負担軽減になるとの賛成意見が掲載された。総務常任委員会では賛成多数だった。"
+        },
+        {
+          "id": "2026-regular3-7",
+          "number": "議案第108号",
+          "title": "茅ヶ崎市立小学校及び中学校の学校医、学校歯科医及び学校薬剤師の公務災害補償に関する条例の一部を改正する条例",
+          "result": "可決",
+          "summary": "政令改正に伴い、学校医等の公務災害に係る補償基礎額や介護補償・葬祭補償の額を改定するもの。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.chigasaki.kanagawa.jp/_res/projects/default_project/_page_/001/068/465/20260828-1.pdf",
+          "vote": "賛成24・反対0"
+        },
+        {
+          "id": "2026-regular3-8",
+          "number": "議案第109号",
+          "title": "茅ヶ崎市認可地縁団体印鑑条例の一部を改正する条例",
+          "result": "可決",
+          "summary": "地方自治法施行規則の改正に伴い、所要の規定を整備するもの。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.chigasaki.kanagawa.jp/_res/projects/default_project/_page_/001/068/465/20260828-1.pdf",
+          "vote": "賛成24・反対0"
+        },
+        {
+          "id": "2026-regular3-9",
+          "number": "議案第110号",
+          "title": "茅ヶ崎市家庭的保育事業等の設備及び運営に関する基準を定める条例の一部を改正する条例の一部を改正する条例",
+          "result": "可決",
+          "summary": "内閣府令改正に伴い、満3歳以上満4歳未満の児童に対する保育士等の数に関する経過措置の期限を定めるもの。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.chigasaki.kanagawa.jp/_res/projects/default_project/_page_/001/068/465/20260828-1.pdf",
+          "vote": "賛成24・反対0"
+        },
+        {
+          "id": "2026-regular3-10",
+          "number": "議案第111号",
+          "title": "茅ヶ崎市景観条例の一部を改正する条例",
+          "result": "可決",
+          "summary": "景観法の改正に伴い、所要の規定を整備するもの。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.chigasaki.kanagawa.jp/_res/projects/default_project/_page_/001/068/465/20260828-1.pdf",
+          "vote": "賛成24・反対0"
+        },
+        {
+          "id": "2026-regular3-11",
+          "number": "議案第112号",
+          "title": "茅ヶ崎市消防団員等公務災害補償条例の一部を改正する条例",
+          "result": "可決",
+          "summary": "政令改正に伴い、非常勤消防団員等に係る葬祭補償の額を改定するもの。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.chigasaki.kanagawa.jp/_res/projects/default_project/_page_/001/068/465/20260828-1.pdf",
+          "vote": "賛成24・反対0"
+        },
+        {
+          "id": "2026-regular3-12",
+          "number": "議案第113号",
+          "title": "動産の取得について",
+          "result": "可決",
+          "summary": "高度救命処置用資機材を一般競争入札により27,021,434円で取得するもの。納入期限は令和8年12月18日。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.chigasaki.kanagawa.jp/_res/projects/default_project/_page_/001/068/465/20260828-1.pdf",
+          "vote": "賛成24・反対0",
+          "discussion": "議会だより238号では、総務常任委員会で機器の選定方法や価格の妥当性確認が質疑され、全会一致と報告された。"
+        },
+        {
+          "id": "2026-regular3-13",
+          "number": "議案第114号",
+          "title": "令和7年度茅ヶ崎市公共下水道事業会計利益の処分について",
+          "result": "可決",
+          "summary": "地方公営企業法に基づき、令和7年度公共下水道事業会計の利益を処分するもの。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.chigasaki.kanagawa.jp/_res/projects/default_project/_page_/001/068/465/20260828-1.pdf",
+          "vote": "賛成24・反対0"
+        },
+        {
+          "id": "2026-regular3-14",
+          "number": "議案第115号",
+          "title": "和解について",
+          "result": "可決",
+          "summary": "公用車の事故について和解を成立させるもの。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.chigasaki.kanagawa.jp/_res/projects/default_project/_page_/001/068/465/20260828-1.pdf",
+          "vote": "賛成24・反対0"
+        },
+        {
+          "id": "2026-regular3-15",
+          "number": "議案第116号",
+          "title": "市道路線の廃止について",
+          "result": "可決",
+          "summary": "下寺尾地内で一般交通の用に供する必要がなくなった市道8122号線を廃止するもの。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.chigasaki.kanagawa.jp/_res/projects/default_project/_page_/001/068/465/20260828-1.pdf",
+          "vote": "賛成24・反対0"
+        },
+        {
+          "id": "2026-regular3-16",
+          "number": "議案第117号の1",
+          "title": "市道路線の認定について",
+          "result": "可決",
+          "summary": "中島地内で築造・帰属された道路を市道2731号線として認定するもの。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.chigasaki.kanagawa.jp/_res/projects/default_project/_page_/001/068/465/20260828-1.pdf",
+          "vote": "賛成24・反対0"
+        },
+        {
+          "id": "2026-regular3-17",
+          "number": "議案第117号の2",
+          "title": "市道路線の認定について",
+          "result": "可決",
+          "summary": "室田二丁目地内で寄附された道路を市道3540号線として認定するもの。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.chigasaki.kanagawa.jp/_res/projects/default_project/_page_/001/068/465/20260828-1.pdf",
+          "vote": "賛成24・反対0"
+        },
+        {
+          "id": "2026-regular3-18",
+          "number": "議案第117号の3",
+          "title": "市道路線の認定について",
+          "result": "可決",
+          "summary": "円蔵地内で築造・帰属された道路を市道4222号線として認定するもの。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.chigasaki.kanagawa.jp/_res/projects/default_project/_page_/001/068/465/20260828-1.pdf",
+          "vote": "賛成24・反対0"
+        },
+        {
+          "id": "2026-regular3-19",
+          "number": "議案第117号の4",
+          "title": "市道路線の認定について",
+          "result": "可決",
+          "summary": "円蔵地内で築造・帰属された道路を市道4223号線として認定するもの。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.chigasaki.kanagawa.jp/_res/projects/default_project/_page_/001/068/465/20260828-1.pdf",
+          "vote": "賛成24・反対0"
+        },
+        {
+          "id": "2026-regular3-20",
+          "number": "議案第117号の5",
+          "title": "市道路線の認定について",
+          "result": "可決",
+          "summary": "市道の再編成及び下寺尾芹沢線の一部を市道8597号線として認定するもの。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.chigasaki.kanagawa.jp/_res/projects/default_project/_page_/001/068/465/20260828-1.pdf",
+          "vote": "賛成24・反対0"
+        },
+        {
+          "id": "2026-regular3-21",
+          "number": "議案第117号の6",
+          "title": "市道路線の認定について",
+          "result": "可決",
+          "summary": "市道8119号線から市道8597号線に接続する道路を市道8598号線として認定するもの。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.chigasaki.kanagawa.jp/_res/projects/default_project/_page_/001/068/465/20260828-1.pdf",
+          "vote": "賛成24・反対0"
+        },
+        {
+          "id": "2026-regular3-22",
+          "number": "議案第117号の7",
+          "title": "市道路線の認定について",
+          "result": "可決",
+          "summary": "市道8122号線の廃止に伴い、新たな市道8599号線として認定するもの。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.chigasaki.kanagawa.jp/_res/projects/default_project/_page_/001/068/465/20260828-1.pdf",
+          "vote": "賛成24・反対0"
+        },
+        {
+          "id": "2026-regular3-23",
+          "number": "議案第118号",
+          "title": "公平委員会委員の選任について",
+          "result": "同意",
+          "summary": "公平委員会委員に佐藤大輔氏を選任するためのもの。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.chigasaki.kanagawa.jp/_res/projects/default_project/_page_/001/068/776/2026918.pdf",
+          "vote": "賛成22・反対0・欠席2"
+        },
+        {
+          "id": "2026-regular3-24",
+          "number": "議会議案第10号",
+          "title": "非核三原則の尊重と堅持を求める意見書",
+          "result": "可決",
+          "summary": "陳情第14号の採択を受け、非核三原則の尊重と堅持を求める意見書を国に提出するもの。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.chigasaki.kanagawa.jp/_res/projects/default_project/_page_/001/068/328/R8t3_saiketsu_0930.pdf",
+          "vote": "賛成18・反対6"
+        },
+        {
+          "id": "2026-regular3-25",
+          "number": "認定第1号",
+          "title": "令和7年度茅ヶ崎市一般会計歳入歳出決算の認定について",
+          "result": "認定",
+          "summary": "収入済額111,381,841,618円（執行率95.0％）、支出済額105,790,886,890円（執行率90.3％）の決算を認定するもの。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.chigasaki.kanagawa.jp/_res/projects/default_project/_page_/001/068/465/20260828-1.pdf",
+          "vote": "賛成22・反対2",
+          "discussion": "議会だより238号の討論では、実質収支約61億円の黒字や道の駅開業・中学校給食全校開始等を評価する賛成意見と、経常収支比率98.4％や市債発行額の高水準、将来世代負担への懸念から反対する意見が掲載された。"
+        },
+        {
+          "id": "2026-regular3-26",
+          "number": "認定第2号",
+          "title": "令和7年度茅ヶ崎市国民健康保険事業特別会計歳入歳出決算の認定について",
+          "result": "認定",
+          "summary": "収入済額22,209,198,184円、支出済額21,722,697,991円の決算を認定するもの。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.chigasaki.kanagawa.jp/_res/projects/default_project/_page_/001/068/465/20260828-1.pdf",
+          "vote": "賛成22・反対2"
+        },
+        {
+          "id": "2026-regular3-27",
+          "number": "認定第3号",
+          "title": "令和7年度茅ヶ崎市後期高齢者医療事業特別会計歳入歳出決算の認定について",
+          "result": "認定",
+          "summary": "収入済額5,038,726,731円、支出済額4,905,849,651円の決算を認定するもの。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.chigasaki.kanagawa.jp/_res/projects/default_project/_page_/001/068/465/20260828-1.pdf",
+          "vote": "賛成22・反対2"
+        },
+        {
+          "id": "2026-regular3-28",
+          "number": "認定第4号",
+          "title": "令和7年度茅ヶ崎市介護保険事業特別会計歳入歳出決算の認定について",
+          "result": "認定",
+          "summary": "収入済額20,661,582,442円、支出済額20,024,314,473円の決算を認定するもの。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.chigasaki.kanagawa.jp/_res/projects/default_project/_page_/001/068/465/20260828-1.pdf",
+          "vote": "賛成22・反対2"
+        },
+        {
+          "id": "2026-regular3-29",
+          "number": "認定第5号",
+          "title": "令和7年度茅ヶ崎市公共用地先行取得事業特別会計歳入歳出決算の認定について",
+          "result": "認定",
+          "summary": "収入済額・支出済額とも248,552,859円の決算を認定するもの。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.chigasaki.kanagawa.jp/_res/projects/default_project/_page_/001/068/465/20260828-1.pdf",
+          "vote": "賛成24・反対0"
+        },
+        {
+          "id": "2026-regular3-30",
+          "number": "認定第6号",
+          "title": "令和7年度茅ヶ崎市公共下水道事業会計決算の認定について",
+          "result": "認定",
+          "summary": "事業収益5,711,510,452円、事業費用5,130,468,398円の決算を認定するもの。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.chigasaki.kanagawa.jp/_res/projects/default_project/_page_/001/068/465/20260828-1.pdf",
+          "vote": "賛成24・反対0"
+        },
+        {
+          "id": "2026-regular3-31",
+          "number": "認定第7号",
+          "title": "令和7年度茅ヶ崎市病院事業会計決算の認定について",
+          "result": "認定",
+          "summary": "事業収益14,627,390,138円、事業費用14,985,120,034円の決算を認定するもの。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.chigasaki.kanagawa.jp/_res/projects/default_project/_page_/001/068/465/20260828-1.pdf",
+          "vote": "賛成24・反対0"
+        },
+        {
+          "id": "2026-regular3-32",
+          "number": "（番号なし）",
+          "title": "人権擁護委員の候補者の推薦について",
+          "result": "異議なし",
+          "summary": "人権擁護委員の候補者の推薦について、9月3日に異議なしとされたもの。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.chigasaki.kanagawa.jp/_res/projects/default_project/_page_/001/068/328/R8t3_saiketsu_0930.pdf"
+        },
+        {
+          "id": "2026-regular3-33",
+          "number": "報告第16号",
+          "title": "令和7年度茅ヶ崎市一般会計予算の継続費精算報告について",
+          "result": "報告",
+          "summary": "令和7年度に完了した継続事業について報告するもの。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.chigasaki.kanagawa.jp/_res/projects/default_project/_page_/001/068/465/20260828-1.pdf"
+        },
+        {
+          "id": "2026-regular3-34",
+          "number": "報告第17号",
+          "title": "令和7年度茅ヶ崎市健全化判断比率について",
+          "result": "報告",
+          "summary": "実質赤字比率、連結実質赤字比率、実質公債費比率及び将来負担比率を報告するもの。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.chigasaki.kanagawa.jp/_res/projects/default_project/_page_/001/068/465/20260828-1.pdf"
+        },
+        {
+          "id": "2026-regular3-35",
+          "number": "報告第18号",
+          "title": "令和7年度茅ヶ崎市資金不足比率について",
+          "result": "報告",
+          "summary": "公共下水道事業会計及び病院事業会計の資金不足比率を報告するもの。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.chigasaki.kanagawa.jp/_res/projects/default_project/_page_/001/068/465/20260828-1.pdf"
+        },
+        {
+          "id": "2026-regular3-36",
+          "number": "報告第19号",
+          "title": "専決処分の報告について",
+          "result": "報告",
+          "summary": "放置自転車等禁止区域の看板が倒れて相手方を負傷させた損害賠償（27,912円）の専決処分を報告するもの。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.chigasaki.kanagawa.jp/_res/projects/default_project/_page_/001/068/465/20260828-1.pdf"
+        },
+        {
+          "id": "2026-regular3-37",
+          "number": "報告第20号",
+          "title": "専決処分の報告について",
+          "result": "報告",
+          "summary": "梅田中学校ソフトボール部の打球が駐車車両に当たった損害賠償（412,090円）の専決処分を報告するもの。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.chigasaki.kanagawa.jp/_res/projects/default_project/_page_/001/068/465/20260828-1.pdf"
+        },
+        {
+          "id": "2026-regular3-38",
+          "number": "報告第21号",
+          "title": "専決処分の報告について",
+          "result": "報告",
+          "summary": "救急車の後退で量水器の上蓋を損傷させた損害賠償（13,200円）の専決処分を報告するもの。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.chigasaki.kanagawa.jp/_res/projects/default_project/_page_/001/068/465/20260828-1.pdf"
+        },
+        {
+          "id": "2026-regular3-39",
+          "number": "報告第22号",
+          "title": "専決処分の報告について",
+          "result": "報告",
+          "summary": "ごみ収集車が外構の塀に接触した損害賠償（352,000円）の専決処分を報告するもの。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.chigasaki.kanagawa.jp/_res/projects/default_project/_page_/001/068/776/2026918.pdf"
+        },
+        {
+          "id": "2026-regular3-40",
+          "number": "報告第23号",
+          "title": "専決処分の報告について",
+          "result": "報告",
+          "summary": "側溝（グレーチング）が跳ね上がり車両を損傷させた損害賠償（58,718円）の専決処分を報告するもの。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.chigasaki.kanagawa.jp/_res/projects/default_project/_page_/001/068/776/2026918.pdf"
+        },
+        {
+          "id": "2026-regular3-41",
+          "number": "報告第24号",
+          "title": "専決処分の報告について",
+          "result": "報告",
+          "summary": "公用車が施設の外壁に接触した損害賠償（84,700円）の専決処分を報告するもの。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.chigasaki.kanagawa.jp/_res/projects/default_project/_page_/001/068/776/2026918.pdf"
+        },
+        {
+          "id": "2026-regular3-42",
+          "number": "陳情第10号",
+          "title": "令和9年度における「障害者の医療費助成制度」に関する陳情",
+          "result": "参考配布",
+          "summary": "市外・郵送で提出され、参考配布とされたもの。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.chigasaki.kanagawa.jp/_res/projects/default_project/_page_/001/068/328/0909.pdf"
+        },
+        {
+          "id": "2026-regular3-43",
+          "number": "陳情第11号",
+          "title": "令和9年度における「透析患者の通院への助成」に関する陳情",
+          "result": "参考配布",
+          "summary": "市外・郵送で提出され、参考配布とされたもの。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.chigasaki.kanagawa.jp/_res/projects/default_project/_page_/001/068/328/0909.pdf"
+        },
+        {
+          "id": "2026-regular3-44",
+          "number": "陳情第12号",
+          "title": "国に対し、OTC類似薬の追加負担の実施を見送ることを求める意見書提出の陳情",
+          "result": "不採択",
+          "summary": "環境厚生常任委員会で審査され、賛成少数で不採択とされたもの。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.chigasaki.kanagawa.jp/_res/projects/default_project/_page_/001/068/328/0909.pdf"
+        },
+        {
+          "id": "2026-regular3-45",
+          "number": "陳情第13号",
+          "title": "保育所等利用調整における安全上の事情への配慮及び制度運用の明確化を求める陳情",
+          "result": "不採択",
+          "summary": "文化教育常任委員会で審査され、賛成少数で不採択とされたもの。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.chigasaki.kanagawa.jp/_res/projects/default_project/_page_/001/068/328/0909.pdf"
+        },
+        {
+          "id": "2026-regular3-46",
+          "number": "陳情第14号",
+          "title": "非核三原則の尊重と堅持を求める意見書を国に提出することを求める陳情書",
+          "result": "採択",
+          "summary": "文化教育常任委員会で審査され、賛成多数で採択とされたもの。これを受け議会議案第10号の意見書が可決された。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.chigasaki.kanagawa.jp/_res/projects/default_project/_page_/001/068/328/0909.pdf"
+        }
+      ],
+      "questions": [
+        {
+          "member": "滝口友美",
+          "faction": "公明ちがさき",
+          "kind": "一般質問",
+          "topic": "子どもたちの居場所等について／視覚障がい者の方への支援について"
+        },
+        {
+          "member": "水本定弘",
+          "faction": "ちがさき自民クラブ",
+          "kind": "一般質問",
+          "topic": "屋外の公共施設における暑さ対策について／VUCA（ブーカ）時代に求められる教育と人材について"
+        },
+        {
+          "member": "阿部英光",
+          "faction": "公明ちがさき",
+          "kind": "一般質問",
+          "topic": "障がいのある人と家族が必要な支援につながるために／車がなくても市内外へ安心して移動できる公共交通について"
+        },
+        {
+          "member": "菊池雅介",
+          "faction": "公明ちがさき",
+          "kind": "一般質問",
+          "topic": "災害対策地区防災拠点等における避難環境の向上について"
+        },
+        {
+          "member": "岡崎進",
+          "faction": "ちがさき自民クラブ",
+          "kind": "一般質問",
+          "topic": "子どもの安全・安心について／AI等の先進技術を活用した業務改革について"
+        },
+        {
+          "member": "今井理華",
+          "faction": "日本共産党茅ヶ崎市議会議員団",
+          "kind": "一般質問",
+          "topic": "市民の市政への参加について"
+        },
+        {
+          "member": "山口順平",
+          "faction": "市民の声ちがさき",
+          "kind": "一般質問",
+          "topic": "茅ヶ崎海岸グランドプランC地区の公園整備について／高齢単身世帯の増加を見据えた終活支援と本人の尊厳を守る取組について"
+        },
+        {
+          "member": "藤村優佳理",
+          "faction": "市民の声ちがさき",
+          "kind": "一般質問",
+          "topic": "市民の声を予算と実行につなげる市政運営の在り方について"
+        },
+        {
+          "member": "柾木太郎",
+          "faction": "未来創生・湘風クラブ",
+          "kind": "一般質問",
+          "topic": "景気予測と予算編成について／カーボンニュートラルの啓発について／教育現場における労務管理及び教員確保対策について"
+        },
+        {
+          "member": "長谷川由美",
+          "faction": "絆・新政・新しい風",
+          "kind": "一般質問",
+          "topic": "文化・スポーツの振興について／国際交流活動の取組について"
+        },
+        {
+          "member": "木山耕治",
+          "faction": "絆・新政・新しい風",
+          "kind": "一般質問",
+          "topic": "北部地域の環境保全施策について／自転車の交通安全対策について／市内経済対策について"
+        },
+        {
+          "member": "金田俊信",
+          "faction": "日本共産党茅ヶ崎市議会議員団",
+          "kind": "一般質問",
+          "topic": "茅ヶ崎市地域公共交通計画について／文化財・文化施設等の保護と活用について"
+        },
+        {
+          "member": "藤本恵祐",
+          "faction": "会派に属さない議員",
+          "kind": "一般質問",
+          "topic": "令和8年熊本地震を踏まえた本市の震災対策について／小・中学校における児童・生徒の安全確保について／特別自治市制度の法制化について"
+        },
+        {
+          "member": "清野匡志",
+          "faction": "市民の声ちがさき",
+          "kind": "一般質問",
+          "topic": "自転車健康都市の取組について／ごみの減量化とゼロカーボンシティへの取組について／子どもの養育に係る権利について"
+        },
+        {
+          "member": "杉本啓子",
+          "faction": "会派に属さない議員",
+          "kind": "一般質問",
+          "topic": "茅ヶ崎市の防災対策について（避難所の開設・運営及び避難所開設・運営マニュアル等）"
+        }
+      ],
+      "sourceUrls": [
+        "https://www.city.chigasaki.kanagawa.jp/_res/projects/default_project/_page_/001/068/465/20260828-1.pdf",
+        "https://www.city.chigasaki.kanagawa.jp/_res/projects/default_project/_page_/001/068/776/2026918.pdf",
+        "https://www.city.chigasaki.kanagawa.jp/_res/projects/default_project/_page_/001/068/328/R8t3_saiketsu_0930.pdf",
+        "https://www.city.chigasaki.kanagawa.jp/_res/projects/default_project/_page_/001/068/328/R8t3_hontsukoku_0824.pdf",
+        "https://www.city.chigasaki.kanagawa.jp/_res/projects/default_project/_page_/001/068/328/R8t3_chinjyou_0824.pdf",
+        "https://www.city.chigasaki.kanagawa.jp/_res/projects/default_project/_page_/001/068/328/0909.pdf",
+        "https://www.city.chigasaki.kanagawa.jp/_res/projects/default_project/_page_/001/001/081/R81031.pdf",
+        "https://www.city.chigasaki.kanagawa.jp/gikai/meibo/1052691.html"
+      ]
+    },
+    {
+      "id": "2026-regular4",
+      "name": "令和8年第4回定例会",
+      "type": "定例会",
+      "startDate": "2026-11-27",
+      "endDate": "2026-12-18",
+      "status": "held",
+      "overview": "本会議は11月27日、30日、12月1〜3日、17日、18日などに開かれ、一般質問は11月27日から12月3日に17人が行った。補正予算、条例改正、指定管理者の指定、議会事務局を議会局とする議会議案などが審議され、議案等の採決結果は12月18日更新で公表済みで、最終審議も12月18日に行われた。",
+      "notes": "審議結果は公表済みであり未公表の議案はない（陳情を除く）。議員別賛否は公式採決結果表で公表されており、議長を除く23人分を数えた。陳情第15〜18号は審査結果一覧表が12月9日に掲載されたが本調査では本文を取得できなかったため、結果を推測せず「結果未確認」とした。会議録・議会だよりで答弁・討論を確認できていないため answerSummary・discussion は付けていない。",
+      "bills": [
+        {
+          "id": "2026-regular4-1",
+          "number": "議案第119号",
+          "title": "令和8年度茅ヶ崎市一般会計補正予算（第6号）",
+          "result": "可決",
+          "summary": "歳入歳出に626,271千円を追加。人事院勧告に伴う職員給与・期末勤勉手当の改定が中心で、分庁舎バリアフリートイレ整備なども含む。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.chigasaki.kanagawa.jp/_res/projects/default_project/_page_/001/071/301/R8t4_youshi_1120.pdf",
+          "vote": "賛成23・反対0"
+        },
+        {
+          "id": "2026-regular4-2",
+          "number": "議案第120号",
+          "title": "令和8年度茅ヶ崎市一般会計補正予算（第7号）",
+          "result": "可決",
+          "summary": "歳入歳出に604,377千円を追加。臨時財政対策債償還財源の基金積立、感震ブレーカー補助、児童・生徒増に伴う学校備品、鶴嶺公民館屋上防水などが主な内容。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.chigasaki.kanagawa.jp/_res/projects/default_project/_page_/001/071/301/R8t4_youshi_1120.pdf",
+          "vote": "賛成23・反対0"
+        },
+        {
+          "id": "2026-regular4-3",
+          "number": "議案第121号",
+          "title": "令和8年度茅ヶ崎市国民健康保険事業特別会計補正予算（第2号）",
+          "result": "可決",
+          "summary": "歳入歳出に7,520千円を追加し、職員給与費等を増額するもの。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.chigasaki.kanagawa.jp/_res/projects/default_project/_page_/001/071/301/R8t4_youshi_1120.pdf",
+          "vote": "賛成23・反対0"
+        },
+        {
+          "id": "2026-regular4-4",
+          "number": "議案第122号",
+          "title": "令和8年度茅ヶ崎市後期高齢者医療事業特別会計補正予算（第2号）",
+          "result": "可決",
+          "summary": "歳入歳出に2,561千円を追加し、職員給与費等を増額するもの。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.chigasaki.kanagawa.jp/_res/projects/default_project/_page_/001/071/301/R8t4_youshi_1120.pdf",
+          "vote": "賛成23・反対0"
+        },
+        {
+          "id": "2026-regular4-5",
+          "number": "議案第123号",
+          "title": "令和8年度茅ヶ崎市介護保険事業特別会計補正予算（第2号）",
+          "result": "可決",
+          "summary": "歳入歳出に10,373千円を追加し、職員給与費等を増額するもの。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.chigasaki.kanagawa.jp/_res/projects/default_project/_page_/001/071/301/R8t4_youshi_1120.pdf",
+          "vote": "賛成23・反対0"
+        },
+        {
+          "id": "2026-regular4-6",
+          "number": "議案第124号",
+          "title": "令和8年度茅ヶ崎市介護保険事業特別会計補正予算（第3号）",
+          "result": "可決",
+          "summary": "歳入歳出に15,647千円を追加。令和9年度制度改正対応のシステム改修と要介護・要支援認定調査委託の増加に対応するもの。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.chigasaki.kanagawa.jp/_res/projects/default_project/_page_/001/071/301/R8t4_youshi_1120.pdf",
+          "vote": "賛成23・反対0"
+        },
+        {
+          "id": "2026-regular4-7",
+          "number": "議案第125号",
+          "title": "令和8年度茅ヶ崎市公共用地先行取得事業特別会計補正予算（第1号）",
+          "result": "可決",
+          "summary": "歳入歳出に1,159,821千円を追加し、みどりの保全事業用地を先行取得するもの。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.chigasaki.kanagawa.jp/_res/projects/default_project/_page_/001/071/301/R8t4_youshi_1120.pdf",
+          "vote": "賛成23・反対0"
+        },
+        {
+          "id": "2026-regular4-8",
+          "number": "議案第126号",
+          "title": "令和8年度茅ヶ崎市公共下水道事業会計補正予算（第1号）",
+          "result": "可決",
+          "summary": "収益的収入に3,367千円、収益的支出に5,992千円などを追加し、職員給与改定等に対応するもの。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.chigasaki.kanagawa.jp/_res/projects/default_project/_page_/001/071/301/R8t4_youshi_1120.pdf",
+          "vote": "賛成23・反対0"
+        },
+        {
+          "id": "2026-regular4-9",
+          "number": "議案第127号",
+          "title": "令和8年度茅ヶ崎市病院事業会計補正予算（第2号）",
+          "result": "可決",
+          "summary": "収益的収入に3,970千円、収益的支出に188,140千円を追加し、職員給与改定等に対応するもの。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.chigasaki.kanagawa.jp/_res/projects/default_project/_page_/001/071/301/R8t4_youshi_1120.pdf",
+          "vote": "賛成23・反対0"
+        },
+        {
+          "id": "2026-regular4-10",
+          "number": "議案第128号",
+          "title": "茅ヶ崎市犯罪被害者等支援条例の一部を改正する条例",
+          "result": "可決",
+          "summary": "二次被害防止に関する基本理念を明確にし、市民及び事業者の責務を定める等のためのもの。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.chigasaki.kanagawa.jp/_res/projects/default_project/_page_/001/071/301/R8t4_youshi_1120.pdf",
+          "vote": "賛成23・反対0"
+        },
+        {
+          "id": "2026-regular4-11",
+          "number": "議案第129号",
+          "title": "茅ヶ崎市放課後児童健全育成事業の設備及び運営に関する基準を定める条例の一部を改正する条例",
+          "result": "可決",
+          "summary": "基準改正に鑑み、放課後児童支援員の基礎資格等に係る基準を緩和するもの。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.chigasaki.kanagawa.jp/_res/projects/default_project/_page_/001/071/301/R8t4_youshi_1120.pdf",
+          "vote": "賛成23・反対0"
+        },
+        {
+          "id": "2026-regular4-12",
+          "number": "議案第130号",
+          "title": "茅ヶ崎市下水道条例の一部を改正する条例",
+          "result": "可決",
+          "summary": "下水道法の改正に伴い、所要の規定を整備するもの。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.chigasaki.kanagawa.jp/_res/projects/default_project/_page_/001/071/301/R8t4_youshi_1120.pdf",
+          "vote": "賛成23・反対0"
+        },
+        {
+          "id": "2026-regular4-13",
+          "number": "議案第131号",
+          "title": "茅ヶ崎市火災予防条例の一部を改正する条例",
+          "result": "可決",
+          "summary": "飲食店等の排気ダクトやグリス除去装置に付着した油脂等への着火による火災を踏まえ、管理基準を定めるもの。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.chigasaki.kanagawa.jp/_res/projects/default_project/_page_/001/071/301/R8t4_youshi_1120.pdf",
+          "vote": "賛成23・反対0"
+        },
+        {
+          "id": "2026-regular4-14",
+          "number": "議案第132号",
+          "title": "茅ヶ崎市病院事業の設置等に関する条例の一部を改正する条例",
+          "result": "可決",
+          "summary": "要指導医薬品等との代替性が高い薬剤の特別費用徴収に関し定め、普通診断書等の手数料を引き上げるもの。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.chigasaki.kanagawa.jp/_res/projects/default_project/_page_/001/071/301/R8t4_youshi_1120.pdf",
+          "vote": "賛成23・反対0"
+        },
+        {
+          "id": "2026-regular4-15",
+          "number": "議案第133号",
+          "title": "教育委員会委員の任命について",
+          "result": "同意",
+          "summary": "教育委員会委員に赤坂雅裕氏を任命するためのもの。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.chigasaki.kanagawa.jp/_res/projects/default_project/_page_/001/071/301/R8t4_youshi_1120.pdf",
+          "vote": "賛成22・反対0・欠席1"
+        },
+        {
+          "id": "2026-regular4-16",
+          "number": "議案第134号",
+          "title": "工事請負契約の変更について",
+          "result": "可決",
+          "summary": "浜園橋橋りょう整備工事（護岸工）について、河川増水対応に伴う施工内容変更等により契約金額を増額し工期を延長するもの。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.chigasaki.kanagawa.jp/_res/projects/default_project/_page_/001/071/301/R8t4_youshi_1120.pdf",
+          "vote": "賛成23・反対0"
+        },
+        {
+          "id": "2026-regular4-17",
+          "number": "議案第135号",
+          "title": "工事請負契約の変更について",
+          "result": "可決",
+          "summary": "新鶴嶺橋長寿命化修繕工事について、関係機関との調整に日数を要したため工期を延長するもの。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.chigasaki.kanagawa.jp/_res/projects/default_project/_page_/001/071/301/R8t4_youshi_1120.pdf",
+          "vote": "賛成23・反対0"
+        },
+        {
+          "id": "2026-regular4-18",
+          "number": "議案第136号",
+          "title": "工事請負契約の変更について",
+          "result": "可決",
+          "summary": "浜須賀中学校南棟大規模改修（建築）工事（その2）について、労務単価改定に伴い契約金額を増額するもの。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.chigasaki.kanagawa.jp/_res/projects/default_project/_page_/001/071/301/R8t4_youshi_1120.pdf",
+          "vote": "賛成23・反対0"
+        },
+        {
+          "id": "2026-regular4-19",
+          "number": "議案第137号",
+          "title": "指定管理者の指定について",
+          "result": "可決",
+          "summary": "茅ヶ崎市松林ケアセンターの指定管理者に社会福祉法人慶寿会を指定するもの。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.chigasaki.kanagawa.jp/_res/projects/default_project/_page_/001/071/301/R8t4_youshi_1120.pdf",
+          "vote": "賛成23・反対0"
+        },
+        {
+          "id": "2026-regular4-20",
+          "number": "議案第138号",
+          "title": "指定管理者の指定について",
+          "result": "可決",
+          "summary": "茅ヶ崎市元町ケアセンターの指定管理者に社会福祉法人麗寿会を指定するもの。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.chigasaki.kanagawa.jp/_res/projects/default_project/_page_/001/071/301/R8t4_youshi_1120.pdf",
+          "vote": "賛成23・反対0"
+        },
+        {
+          "id": "2026-regular4-21",
+          "number": "議案第139号",
+          "title": "指定管理者の指定について",
+          "result": "可決",
+          "summary": "萩園いこいの里及び茅ヶ崎市萩園ケアセンターの指定管理者に社会福祉法人翔の会を指定するもの。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.chigasaki.kanagawa.jp/_res/projects/default_project/_page_/001/071/301/R8t4_youshi_1120.pdf",
+          "vote": "賛成23・反対0"
+        },
+        {
+          "id": "2026-regular4-22",
+          "number": "議案第140号",
+          "title": "指定管理者の指定について",
+          "result": "可決",
+          "summary": "茅ヶ崎市柳島キャンプ場の指定管理者に株式会社アグサを指定するもの。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.chigasaki.kanagawa.jp/_res/projects/default_project/_page_/001/071/301/R8t4_youshi_1120.pdf",
+          "vote": "賛成23・反対0"
+        },
+        {
+          "id": "2026-regular4-23",
+          "number": "議案第141号の1",
+          "title": "市道路線の廃止について",
+          "result": "可決",
+          "summary": "室田一丁目地内で一般交通の用に供する必要がなくなった市道3323号線を廃止するもの。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.chigasaki.kanagawa.jp/_res/projects/default_project/_page_/001/071/301/R8t4_youshi_1120.pdf",
+          "vote": "賛成23・反対0"
+        },
+        {
+          "id": "2026-regular4-24",
+          "number": "議案第141号の2",
+          "title": "市道路線の廃止について",
+          "result": "可決",
+          "summary": "香川五丁目地内で一般交通の用に供する必要がなくなった市道7720号線を廃止するもの。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.chigasaki.kanagawa.jp/_res/projects/default_project/_page_/001/071/301/R8t4_youshi_1120.pdf",
+          "vote": "賛成23・反対0"
+        },
+        {
+          "id": "2026-regular4-25",
+          "number": "議案第142号の1",
+          "title": "市道路線の認定について",
+          "result": "可決",
+          "summary": "松尾地内で築造・帰属された道路を市道2732号線として認定するもの。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.chigasaki.kanagawa.jp/_res/projects/default_project/_page_/001/071/301/R8t4_youshi_1120.pdf",
+          "vote": "賛成23・反対0"
+        },
+        {
+          "id": "2026-regular4-26",
+          "number": "議案第142号の2",
+          "title": "市道路線の認定について",
+          "result": "可決",
+          "summary": "市道3323号線を再編成し、新たな市道3541号線として認定するもの。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.chigasaki.kanagawa.jp/_res/projects/default_project/_page_/001/071/301/R8t4_youshi_1120.pdf",
+          "vote": "賛成23・反対0"
+        },
+        {
+          "id": "2026-regular4-27",
+          "number": "議案第143号",
+          "title": "茅ヶ崎市議会議員の議員報酬及び費用弁償等に関する条例等の一部を改正する条例",
+          "result": "可決",
+          "summary": "職員給与改定に鑑み、議員及び市長等の期末手当並びに短時間勤務会計年度任用職員の期末・勤勉手当を改定するもの。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.chigasaki.kanagawa.jp/_res/projects/default_project/_page_/001/071/301/R8t4_youshi_02_1120.pdf",
+          "vote": "賛成23・反対0"
+        },
+        {
+          "id": "2026-regular4-28",
+          "number": "議案第144号",
+          "title": "茅ヶ崎市職員給与条例及び茅ヶ崎市一般職の任期付職員の採用等に関する条例の一部を改正する条例",
+          "result": "可決",
+          "summary": "国家公務員に準じて、職員の給料月額並びに期末手当及び勤勉手当の額を改定するもの。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.chigasaki.kanagawa.jp/_res/projects/default_project/_page_/001/071/301/R8t4_youshi_02_1120.pdf",
+          "vote": "賛成23・反対0"
+        },
+        {
+          "id": "2026-regular4-29",
+          "number": "議案第145号",
+          "title": "工事請負契約の変更について",
+          "result": "可決",
+          "summary": "令和7年度準用河川千ノ川整備工事について、地下水位対応と地中埋設物処分量確定により契約金額を増額するもの。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.chigasaki.kanagawa.jp/_res/projects/default_project/_page_/001/071/301/R8t4_youshi_03_1209.pdf",
+          "vote": "賛成23・反対0"
+        },
+        {
+          "id": "2026-regular4-30",
+          "number": "議会議案第11号",
+          "title": "茅ヶ崎市議会の個人情報の保護に関する条例の一部を改正する条例",
+          "result": "可決",
+          "summary": "個人情報保護法改正を踏まえ、罰則に関する規定を改めるもの。令和9年1月17日施行。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.chigasaki.kanagawa.jp/_res/projects/default_project/_page_/001/071/301/R8t4_gikaigian_1216.pdf",
+          "vote": "賛成23・反対0"
+        },
+        {
+          "id": "2026-regular4-31",
+          "number": "議会議案第12号",
+          "title": "茅ヶ崎市議会基本条例等の一部を改正する条例",
+          "result": "可決",
+          "summary": "議会事務局を議会局とし、議員補佐機能と政策立案機能の向上を図るもの。令和9年4月1日施行。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.chigasaki.kanagawa.jp/_res/projects/default_project/_page_/001/071/301/R8t4_gikaigian_1216.pdf",
+          "vote": "賛成23・反対0"
+        },
+        {
+          "id": "2026-regular4-32",
+          "number": "議会議案第13号",
+          "title": "茅ヶ崎市議会会議規則の一部を改正する規則",
+          "result": "可決",
+          "summary": "議会事務局設置条例等の改正に伴い、所要の規定を整備するもの。令和9年4月1日施行。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.chigasaki.kanagawa.jp/_res/projects/default_project/_page_/001/071/301/R8t4_gikaigian_1216.pdf",
+          "vote": "賛成23・反対0"
+        },
+        {
+          "id": "2026-regular4-33",
+          "number": "議会議案第14号",
+          "title": "茅ヶ崎市議会図書室規程等の一部を改正する告示",
+          "result": "可決",
+          "summary": "議会事務局設置条例等の改正に伴い、図書室規程・公印規程等の所要の規定を整備するもの。令和9年4月1日施行。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.chigasaki.kanagawa.jp/_res/projects/default_project/_page_/001/071/301/R8t4_gikaigian_1216.pdf",
+          "vote": "賛成23・反対0"
+        },
+        {
+          "id": "2026-regular4-34",
+          "number": "（番号なし）",
+          "title": "人権擁護委員の候補者の推薦について",
+          "result": "異議なし",
+          "summary": "人権擁護委員の候補者の推薦について、12月3日に異議なしとされたもの。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.chigasaki.kanagawa.jp/_res/projects/default_project/_page_/001/071/301/R8t4_saiketsu_1218_01.pdf"
+        },
+        {
+          "id": "2026-regular4-35",
+          "number": "報告第25号",
+          "title": "専決処分の報告について",
+          "result": "報告",
+          "summary": "公用車の広報用スピーカーが建物外壁に接触した損害賠償の専決処分を報告するもの。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.chigasaki.kanagawa.jp/_res/projects/default_project/_page_/001/071/301/R8t4_youshi_1120.pdf"
+        },
+        {
+          "id": "2026-regular4-36",
+          "number": "報告第26号",
+          "title": "専決処分の報告について",
+          "result": "報告",
+          "summary": "公用車が建物の塀に接触した損害賠償の専決処分を報告するもの。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.chigasaki.kanagawa.jp/_res/projects/default_project/_page_/001/071/301/R8t4_youshi_1120.pdf"
+        },
+        {
+          "id": "2026-regular4-37",
+          "number": "報告第27号",
+          "title": "専決処分の報告について",
+          "result": "報告",
+          "summary": "ごみ収集車が相手方宅のフェンスに接触した損害賠償の専決処分を報告するもの。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.chigasaki.kanagawa.jp/_res/projects/default_project/_page_/001/071/301/R8t4_youshi_03_1209.pdf"
+        },
+        {
+          "id": "2026-regular4-38",
+          "number": "陳情第15号",
+          "title": "排泄に課題を抱える障害者の日常生活用具へ排泄予測支援機器の追加認定についての陳情",
+          "result": "結果未確認",
+          "summary": "環境厚生常任委員会に付託された。審査結果一覧表は12月9日に掲載されたが、本調査では本文を取得できず結果未確認。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.chigasaki.kanagawa.jp/_res/projects/default_project/_page_/001/071/301/R8t4_chinjyou_1120.pdf"
+        },
+        {
+          "id": "2026-regular4-39",
+          "number": "陳情第16号",
+          "title": "国に私学助成の拡充を求める意見書の提出を求める陳情",
+          "result": "結果未確認",
+          "summary": "請願・陳情一覧表に掲載された。取扱い・審査結果は本調査では確認できず結果未確認。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.chigasaki.kanagawa.jp/_res/projects/default_project/_page_/001/071/301/R8t4_chinjyou_1120.pdf"
+        },
+        {
+          "id": "2026-regular4-40",
+          "number": "陳情第17号",
+          "title": "神奈川県に私学助成の拡充を求める意見書の提出を求める陳情",
+          "result": "結果未確認",
+          "summary": "請願・陳情一覧表に掲載された。取扱い・審査結果は本調査では確認できず結果未確認。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.chigasaki.kanagawa.jp/_res/projects/default_project/_page_/001/071/301/R8t4_chinjyou_1120.pdf"
+        },
+        {
+          "id": "2026-regular4-41",
+          "number": "陳情第18号",
+          "title": "産後ケア事業の申請手続きおよび実施施設の取扱いに関する陳情",
+          "result": "結果未確認",
+          "summary": "文化教育常任委員会に付託された。審査結果一覧表は12月9日に掲載されたが、本調査では本文を取得できず結果未確認。",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.city.chigasaki.kanagawa.jp/_res/projects/default_project/_page_/001/071/301/R8t4_chinjyou_1120.pdf"
+        }
+      ],
+      "questions": [
+        {
+          "member": "伊藤素明",
+          "faction": "未来創生・湘風クラブ",
+          "kind": "一般質問",
+          "topic": "香川駅周辺地区におけるまちづくりの推進に向けて"
+        },
+        {
+          "member": "金子遥",
+          "faction": "ちがさき自民クラブ",
+          "kind": "一般質問",
+          "topic": "市民の生活環境向上について／市民の安全・安心について"
+        },
+        {
+          "member": "滝口友美",
+          "faction": "公明ちがさき",
+          "kind": "一般質問",
+          "topic": "聴覚障がい者への支援について／高齢者の聞こえの支援について／医療的ケア児支援法の改正について／社会的孤立や社会参加について"
+        },
+        {
+          "member": "山口順平",
+          "faction": "市民の声ちがさき",
+          "kind": "一般質問",
+          "topic": "市民一人一人が主体的に関わる共創のまちづくりについて"
+        },
+        {
+          "member": "加藤大嗣",
+          "faction": "絆・新政・新しい風",
+          "kind": "一般質問",
+          "topic": "3期目を迎える市長の所信について"
+        },
+        {
+          "member": "菊池雅介",
+          "faction": "公明ちがさき",
+          "kind": "一般質問",
+          "topic": "市民が安心して利用できる道路環境について"
+        },
+        {
+          "member": "杉本啓子",
+          "faction": "会派に属さない議員",
+          "kind": "一般質問",
+          "topic": "本市の防災訓練について／市民ギャラリー等の廃止後について"
+        },
+        {
+          "member": "岡崎進",
+          "faction": "ちがさき自民クラブ",
+          "kind": "一般質問",
+          "topic": "防災について"
+        },
+        {
+          "member": "木山耕治",
+          "faction": "絆・新政・新しい風",
+          "kind": "一般質問",
+          "topic": "選挙の執行について／児童クラブについて"
+        },
+        {
+          "member": "吉川ひかり",
+          "faction": "ちがさき立憲クラブ",
+          "kind": "一般質問",
+          "topic": "食品ロスの削減について／乳がんの検診受診率向上に向けた取組及び啓発について／教職員の働き方改革の推進について"
+        },
+        {
+          "member": "阿部英光",
+          "faction": "公明ちがさき",
+          "kind": "一般質問",
+          "topic": "自治体ネットワークにおける情報セキュリティーの確保について／5歳児健診の導入と就学前の支援体制の充実について／農業振興と障がい者の社会参加につながる農福連携の推進について／大雨時におけるアンダーパスの安全対策について"
+        },
+        {
+          "member": "新倉真二",
+          "faction": "絆・新政・新しい風",
+          "kind": "一般質問",
+          "topic": "防災対策について／市役所駐車場について"
+        },
+        {
+          "member": "今井理華",
+          "faction": "日本共産党茅ヶ崎市議会議員団",
+          "kind": "一般質問",
+          "topic": "非常時における子ども・若者の安全・安心の確保について"
+        },
+        {
+          "member": "金田俊信",
+          "faction": "日本共産党茅ヶ崎市議会議員団",
+          "kind": "一般質問",
+          "topic": "北茅ケ崎駅のバリアフリー化について／公共施設故障時の復旧迅速化について"
+        },
+        {
+          "member": "藤本恵祐",
+          "faction": "会派に属さない議員",
+          "kind": "一般質問",
+          "topic": "市制施行80周年について／認知症に関する市民等との協働について／サイバー攻撃への対処について／ハラスメント対応について"
+        },
+        {
+          "member": "長谷川由美",
+          "faction": "絆・新政・新しい風",
+          "kind": "一般質問",
+          "topic": "デジタル技術の活用による市民の利便性向上について／ネスパ茅ヶ崎ビルの利活用などについて"
+        },
+        {
+          "member": "清野匡志",
+          "faction": "市民の声ちがさき",
+          "kind": "一般質問",
+          "topic": "福祉に関する市民の相談窓口について／市役所周辺の安全対策について／ペットのマナーについて／予防接種事業について"
+        }
+      ],
+      "sourceUrls": [
+        "https://www.city.chigasaki.kanagawa.jp/gikai/1034992/1071301.html",
+        "https://www.city.chigasaki.kanagawa.jp/gikai/1035474/1036077.html",
+        "https://www.city.chigasaki.kanagawa.jp/_res/projects/default_project/_page_/001/071/301/R8t4_saiketsu_1218_01.pdf",
+        "https://www.city.chigasaki.kanagawa.jp/_res/projects/default_project/_page_/001/071/301/R8t4_hontsukoku_1120.pdf",
+        "https://www.city.chigasaki.kanagawa.jp/_res/projects/default_project/_page_/001/071/301/R8t4_youshi_1120.pdf",
+        "https://www.city.chigasaki.kanagawa.jp/_res/projects/default_project/_page_/001/071/301/R8t4_youshi_02_1120.pdf",
+        "https://www.city.chigasaki.kanagawa.jp/_res/projects/default_project/_page_/001/071/301/R8t4_youshi_03_1209.pdf",
+        "https://www.city.chigasaki.kanagawa.jp/_res/projects/default_project/_page_/001/071/301/R8t4_gikaigian_1216.pdf",
+        "https://www.city.chigasaki.kanagawa.jp/_res/projects/default_project/_page_/001/071/301/R8t4_chinjyou_1120.pdf",
+        "https://www.city.chigasaki.kanagawa.jp/_res/projects/default_project/_page_/001/071/301/R8t4_chinjyou_kekka_1209.pdf",
+        "https://www.city.chigasaki.kanagawa.jp/gikai/meibo/1052691.html"
+      ]
+    },
+    {
+      "id": "2027-regular1",
+      "name": "令和9年第1回定例会（開催予定）",
+      "type": "定例会",
+      "status": "upcoming",
+      "overview": "定例会は毎年3月・6月・9月・12月に招集される旨が公式サイトに示されています。具体的な日程・資料は未公表のため、開催予定としてのみ触れ、資料は入れていません。",
+      "bills": [],
+      "questions": [],
+      "sourceUrls": [
+        "https://www.city.chigasaki.kanagawa.jp/gikai/"
+      ]
+    }
+  ],
+  "members": [
+    {
+      "faction": "会派に属さない議員",
+      "name": "杉本 啓子",
+      "note": "党派：無所属（議席2）"
+    },
+    {
+      "faction": "市民の声ちがさき",
+      "name": "花田 慎",
+      "note": "党派：日本維新の会（議席4）"
+    },
+    {
+      "faction": "市民の声ちがさき",
+      "name": "山口 順平",
+      "note": "党派：無所属（議席5）"
+    },
+    {
+      "faction": "日本共産党茅ヶ崎市議会議員団",
+      "name": "金田 俊信",
+      "note": "党派：日本共産党（議席6）"
+    },
+    {
+      "faction": "日本共産党茅ヶ崎市議会議員団",
+      "name": "今井 理華",
+      "note": "党派：日本共産党（議席7）"
+    },
+    {
+      "faction": "ちがさき自民クラブ",
+      "name": "金子 遥",
+      "note": "党派：無所属（議席9）"
+    },
+    {
+      "faction": "ちがさき自民クラブ",
+      "name": "水本 定弘",
+      "note": "党派：無所属（議席10）"
+    },
+    {
+      "faction": "会派に属さない議員",
+      "name": "藤本 恵祐",
+      "note": "党派：無所属（議席11）"
+    },
+    {
+      "faction": "ちがさき立憲クラブ",
+      "name": "早川 仁美",
+      "note": "党派：立憲民主党（議席12）",
+      "role": "副議長"
+    },
+    {
+      "faction": "ちがさき立憲クラブ",
+      "name": "吉川 ひかり",
+      "note": "党派：立憲民主党（議席13）"
+    },
+    {
+      "faction": "市民の声ちがさき",
+      "name": "清野 匡志",
+      "note": "党派：参政党（議席15）"
+    },
+    {
+      "faction": "絆・新政・新しい風",
+      "name": "木山 耕治",
+      "note": "党派：無所属（議席16）"
+    },
+    {
+      "faction": "絆・新政・新しい風",
+      "name": "新倉 真二",
+      "note": "党派：無所属（議席17）"
+    },
+    {
+      "faction": "絆・新政・新しい風",
+      "name": "岸 正明",
+      "note": "党派：無所属（議席18）",
+      "role": "議長"
+    },
+    {
+      "faction": "ちがさき自民クラブ",
+      "name": "岡崎 進",
+      "note": "党派：自由民主党（議席19）"
+    },
+    {
+      "faction": "ちがさき自民クラブ",
+      "name": "水島 誠司",
+      "note": "党派：自由民主党（議席20）"
+    },
+    {
+      "faction": "公明ちがさき",
+      "name": "菊池 雅介",
+      "note": "党派：公明党（議席21）"
+    },
+    {
+      "faction": "公明ちがさき",
+      "name": "滝口 友美",
+      "note": "党派：公明党（議席22）"
+    },
+    {
+      "faction": "公明ちがさき",
+      "name": "山崎 広子",
+      "note": "党派：公明党（議席23。公式名簿注記：正しくは「立つ崎」）"
+    },
+    {
+      "faction": "公明ちがさき",
+      "name": "阿部 英光",
+      "note": "党派：公明党（議席24）"
+    },
+    {
+      "faction": "絆・新政・新しい風",
+      "name": "長谷川 由美",
+      "note": "党派：自由民主党（議席25）"
+    },
+    {
+      "faction": "絆・新政・新しい風",
+      "name": "加藤 大嗣",
+      "note": "党派：自由民主党（議席26）"
+    },
+    {
+      "faction": "未来創生・湘風クラブ",
+      "name": "伊藤 素明",
+      "note": "党派：無所属（議席27）"
+    },
+    {
+      "faction": "未来創生・湘風クラブ",
+      "name": "柾木 太郎",
+      "note": "党派：無所属（議席28）"
+    }
+  ],
+  "memberNote": "定数は茅ヶ崎市議会議員定数条例により28人、現員24人、欠員4人（議席1・3・8・14番）。現在の議員は令和5年4月23日施行の市議会議員選挙で選出され、任期は令和9年4月30日まで（市議会のしくみ、令和8年11月6日更新）。議長は岸 正明（絆・新政・新しい風）、副議長は早川 仁美（ちがさき立憲クラブ）で、令和7年5月15日の令和7年第1回臨時会で岸議員が議長に再任、早川議員が副議長に選出され、慣例による任期はともに2年。会派構成は絆・新政・新しい風5人、ちがさき自民クラブ4人、公明ちがさき4人、市民の声ちがさき3人、ちがさき立憲クラブ2人、未来創生・湘風クラブ2人、日本共産党茅ヶ崎市議会議員団2人、会派に属さない議員2人（会派別名簿、令和8年10月27日更新）。住所・電話・生年月日等は収録していない。",
+  "sources": [
+    {
+      "label": "市議会トップ",
+      "url": "https://www.city.chigasaki.kanagawa.jp/gikai/"
+    },
+    {
+      "label": "市議会議員名簿（議席順）",
+      "url": "https://www.city.chigasaki.kanagawa.jp/gikai/meibo/1001100/index.html"
+    },
+    {
+      "label": "市議会議員名簿PDF（令和8年10月28日現在）",
+      "url": "https://www.city.chigasaki.kanagawa.jp/_res/projects/default_project/_page_/001/001/105/meibo20261028.pdf"
+    },
+    {
+      "label": "会派別名簿（令和8年10月27日更新）",
+      "url": "https://www.city.chigasaki.kanagawa.jp/gikai/meibo/1052691.html"
+    },
+    {
+      "label": "市議会のしくみ（定数28人・現員24人）",
+      "url": "https://www.city.chigasaki.kanagawa.jp/gikai/1001072.html"
+    },
+    {
+      "label": "議長・副議長",
+      "url": "https://www.city.chigasaki.kanagawa.jp/gikai/1001023/index.html"
+    },
+    {
+      "label": "令和8年第4回定例会に関する資料（議案書・一般質問通告一覧表・議案等の議決結果を集約）",
+      "url": "https://www.city.chigasaki.kanagawa.jp/gikai/1034992/1071301.html"
+    },
+    {
+      "label": "議案等の議決結果等（令和8年第1回定例会）",
+      "url": "https://www.city.chigasaki.kanagawa.jp/_res/projects/default_project/_page_/001/066/639/R8t1_saiketsu_0324.pdf"
+    },
+    {
+      "label": "議案等の議決結果等（令和8年第2回定例会）",
+      "url": "https://www.city.chigasaki.kanagawa.jp/_res/projects/default_project/_page_/001/067/452/R8t2_saiketsu_0629.pdf"
+    },
+    {
+      "label": "ちがさき市議会だよりNo.237（令和8年7月31日発行・第2回定例会）",
+      "url": "https://www.city.chigasaki.kanagawa.jp/_res/projects/default_project/_page_/001/001/081/0731.pdf"
+    },
+    {
+      "label": "ちがさき市議会だよりNo.238（令和8年10月31日発行・第3回定例会）",
+      "url": "https://www.city.chigasaki.kanagawa.jp/_res/projects/default_project/_page_/001/001/081/R81031.pdf"
+    },
+    {
+      "label": "本会議・委員会速報／会議映像",
+      "url": "https://www.city.chigasaki.kanagawa.jp/gikai/eizo/1019537.html"
+    },
+    {
+      "label": "令和8年度茅ヶ崎市予算説明資料",
+      "url": "https://www.city.chigasaki.kanagawa.jp/_res/projects/default_project/_page_/001/066/639/R8t1_yosansetsumeishiryou_0216.pdf"
+    },
+    {
+      "label": "令和8年度予算編成方針",
+      "url": "https://www.city.chigasaki.kanagawa.jp/_res/projects/default_project/_page_/001/065/193/R8yosannhennseihousinn.pdf"
+    }
+  ]
+}
